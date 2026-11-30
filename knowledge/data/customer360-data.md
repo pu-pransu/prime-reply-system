@@ -13,7 +13,7 @@ Common file: https://docs.google.com/spreadsheets/d/1h1RnNdoFDI2CR8dvM1SscUh1Xb0
 | Tab | Contents |
 |---|---|
 | Mapping | One row per investor: USER_ID, PU_USER_ID, PHONE, EMAIL, FETCH_DATE, FILE, FILE_LINK |
-| Funds | Fund master per ISIN: name, category, AMC, minimum SIP, exit-load rules, benchmark |
+| Funds | Fund master per ISIN: name, category, AMC, exit-load rules, benchmark. **No minimum SIP column** (checked 30 Nov 2026): SIP minimums must be verified from the scheme or the app |
 | ISIN's | ISIN to fund name |
 | Meta | B1 last successful sync (IST), B2 last run, B3 OK or FAILED, then row counts and file sizes |
 | Files | The list of the 32 user files |

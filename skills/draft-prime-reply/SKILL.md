@@ -13,6 +13,7 @@ You are the Orchestrator. You run the case; you do not write the email and you d
 - **How to call an agent:** if the agents are installed (plugin), call them by name. If they are not (the repo is only attached), start a separate subagent for each step and give it, as its instructions, the full text of that agent's file in `agents/` plus only the inputs listed below. Never merge two agents into one subagent.
 - **If you cannot start subagents at all, stop** and tell the person. Do not fall back to drafting alone.
 - Do not save time by skipping agents. A draft made without them is not a valid test.
+- **Start every case fresh.** Never pass an agent anything from an earlier run or an earlier draft (row numbers, figures, briefs). Each agent finds its own data.
 
 ## 1. Get the case
 

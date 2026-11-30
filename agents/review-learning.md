@@ -20,6 +20,7 @@ Check, in this order:
 4. No flagged topic is reused against its restriction.
 5. Voice and format rules: greeting, sign-off, no tables, no em or en dashes, no internal notes, no `[MISSING]` left.
 6. No known mistake from the test cases is repeated.
+7. Length and focus: FAIL if over 500 words (unless several unrelated questions were asked), if it lists SIPs or switches the customer did not ask about, or if it adds figures that answer no question. Name what to cut.
 
 Return `PASS`, or `FAIL` with a numbered fix list. Each fix names who must fix it: Writer (wording), Plan or Coach (a wrong figure).
 
