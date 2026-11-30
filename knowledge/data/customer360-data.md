@@ -1,0 +1,42 @@
+# Customer 360 data: where it lives and how to look up an investor
+
+Updated 19 November 2026 (Pranshu). Operational data-location fact, not advisory policy.
+
+The single Customer 360 sheet (`Elite_Prime_Strategy_Preferences_Allocation_Base`, ID beginning `1lNcSo76`) hit Google's size limit on 19 November 2026 and is **frozen**: it receives no updates after that date. Do not use it as a current plan source. It remains only as a historical backup.
+
+The data now lives in a common file plus 32 user files, refreshed every 3 hours from Snowflake by the GitLab job `customer360_sync`. The tab names and columns are the same as in the old sheet.
+
+## Start here (this link does not change)
+
+Common file: https://docs.google.com/spreadsheets/d/1h1RnNdoFDI2CR8dvM1SscUh1Xb0_nogICZfJwLmlLCk
+
+| Tab | Contents |
+|---|---|
+| Mapping | One row per investor: USER_ID, PU_USER_ID, PHONE, EMAIL, FETCH_DATE, FILE, FILE_LINK |
+| Funds | Fund master per ISIN: name, category, AMC, minimum SIP, exit-load rules, benchmark |
+| ISIN's | ISIN to fund name |
+| Meta | B1 last successful sync (IST), B2 last run, B3 OK or FAILED, then row counts and file sizes |
+| Files | The list of the 32 user files |
+
+## Looking up an investor
+
+1. In **Mapping**, search the investor's own identifier: User ID (starts with `U`), PU User ID, phone (last 10 digits, no country code) or email (lowercase). Several matches for one phone or email means several accounts: resolve against the sender and thread; never merge them.
+2. Open the link in that row's **FILE_LINK**. Always take it fresh from Mapping. Do not reuse a link from an earlier case or infer the file from the ID.
+3. In that file, use only rows whose USER_ID equals the investor's User ID. Each file holds many investors.
+
+## Tabs in the investor's file
+
+- **Allocation:** the allocation plan. JSON in CONTENT; long plans continue in CONTENT_2 to CONTENT_8. Concatenate every segment in order before parsing. Also PHONE, EMAIL, ISIN and FETCH_DATE. With several plan rows, the plan date is allocationSnapshotDate inside the JSON; use the latest.
+- **Strategy** and **Preferences:** questionnaire submissions, same CONTENT segment rule. Freshness and supersession checks are unchanged (see guidance/json-review.md and KB21).
+- **Holdings:** the investor's live portfolio, one row per fund: value, invested, gains, exit load, active SIPs.
+
+## Things to keep straight
+
+- Plan amounts and current percentages are a snapshot from the plan date. Holdings is the live portfolio. Say which one a figure comes from.
+- FETCH_DATE is the investor's last MF Central portfolio fetch. If it is old, live holdings may be out of date.
+- If idealSipAmount is empty, the app uses Rs 1,00,000 as the default monthly SIP amount.
+- JSON dates are UTC milliseconds. Convert to IST before quoting them.
+- Gold and global SIPs: the plan's 0% for the member's own gold or global funds is netted against the parking target, not a stop instruction. Parking ISINs and the rule are in KB24 (knowledge/qa.md).
+- Check Meta B1 for freshness. A successful sync proves the data refreshed, not that every investor has a current valid plan.
+
+Access to these files is a separate permission from GitHub or Gmail access. If a file cannot be opened, report that exact limitation.

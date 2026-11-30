@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.1",
+  "case_id": "",
+  "thread_id_private": "",
+  "latest_message_id_private": "",
+  "original_message_states_private": [],
+  "questions_in_customer_order": [],
+  "unresolved_earlier_questions": [],
+  "latest_reviewer_edits": [],
+  "investor_match": {
+    "verified": false,
+    "method": "",
+    "evidence_private": ""
+  },
+  "plan": {
+    "required": true,
+    "source": "",
+    "deployment_verified": false,
+    "snapshot": "",
+    "hash": "",
+    "full_payload_read": false,
+    "identity_match": false,
+    "budget_reconciled": false
+  },
+  "calculations_private": {
+    "switch_legs": [],
+    "retained_balances": [],
+    "positive_sips": [],
+    "allocation_before_after": [],
+    "holdings_count_basis": ""
+  },
+  "guidance_refs": [],
+  "examples_with_evidence_status": [],
+  "current_claims_with_sources": [],
+  "conflicts_or_missing_input": [],
+  "human_draft_baseline_private": "",
+  "review_gates": {},
+  "customer_body_private": "",
+  "save_record_private": {
+    "authorised": false,
+    "latest_thread_rechecked": false,
+    "recipients_verified": false,
+    "saved": false,
+    "readback_verified": false,
+    "states_verified": false,
+    "action": "draft_only",
+    "send_authorised": false
+  },
+  "shared_operation": {
+    "human_owner": "",
+    "batch_id": "",
+    "main_guidance_commit": "",
+    "mailbox_session_id": "",
+    "mailbox_fencing_token": "",
+    "ownership_rechecked_before_save": false,
+    "private_checkpoint_ref": ""
+  }
+}

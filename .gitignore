@@ -1,0 +1,9 @@
+# Never commit customer data. Raw emails, exports, plan JSONs and case packets stay outside Git.
+private/
+exports/
+*.eml
+*.mbox
+*.csv
+*.xlsx
+case-packets/
+.DS_Store

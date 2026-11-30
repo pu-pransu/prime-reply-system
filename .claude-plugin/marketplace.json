@@ -1,0 +1,11 @@
+{
+  "name": "prime-reply-system",
+  "owner": { "name": "Pransu" },
+  "plugins": [
+    {
+      "name": "prime-reply-system",
+      "source": "./",
+      "description": "Prime investor email reply agents and knowledge bank."
+    }
+  ]
+}
