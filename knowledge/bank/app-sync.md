@@ -6,7 +6,7 @@ agents: [user-context, coach, writer]
 keywords: [Active SIPs, Active Funds, refetch portfolio, refresh portfolio, MF Central, sync, not showing, wrong SIP, Start SIP, fix portfolio banner, Prime Insights, GIFT City, ETF, external SIP, Zerodha Coin, bug, net worth, PPF, overlap calculator, market cap]
 email_pairs: 84
 months: "2026-02..2026-12"
-amee_sources: [knowledge/app-screens/README.md, knowledge/execution/implementation-checks.md]
+amee_sources: [knowledge/app-screens/README.md, knowledge/rules/implementation-checks.md]
 last_verified: 2026-12-03
 ---
 

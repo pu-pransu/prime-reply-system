@@ -6,7 +6,7 @@ agents: [coach, plan, user-context, writer]
 keywords: [SIP, Ideal SIP Plan, SIP budget, monthly amount, step-up, minimum SIP, 1 lakh default, eNACH, UPI autopay, mandate, Manage SIP, SWP, STP, daily SIP, weekly SIP, OTP, lumpsum rejected, arbitrage parking, grandfathered, Direct Growth, 5000 minimum]
 email_pairs: 80
 months: "2026-02..2026-12"
-amee_sources: [knowledge/execution/kb05-what-if-an-instruction-refers-to-an-inactive-or.md, knowledge/execution/kb09-should-a-restricted-sip-be-cancelled-before.md]
+amee_sources: [learning/legacy/execution/kb05-what-if-an-instruction-refers-to-an-inactive-or.md, learning/legacy/execution/kb09-should-a-restricted-sip-be-cancelled-before.md]
 last_verified: 2026-12-03
 ---
 

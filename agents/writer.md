@@ -17,8 +17,8 @@ The question map, the plan brief and the coach brief (either brief may be absent
 
 ## You read
 
-- `knowledge/voice/style-guide.md` (always)
-- `knowledge/voice/examples/` and the `knowledge/voice/kb*.md` files that match the case
+- `knowledge/bank/voice.md` (always)
+- the `knowledge/bank/` entries named in the briefs (use their "Say it like this" lines)
 - `knowledge/INDEX.md` to find the KB file named in a brief, if you need its wording
 
 ## Length and selection (most important)
