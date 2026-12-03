@@ -1523,7 +1523,7 @@
     "high minimum",
     "excluded"
    ],
-   "status": "needs-owner-decision",
+   "status": "time-sensitive",
    "verify": "Whether Invesco India Arbitrage is still an approved substitute and its current minimums; do not offer it unless the platform minimum is the actual blocker",
    "evidence": "12 email replies, latest 2026-11; Amee KB03 (agrees on default; Invesco exception not covered)",
    "changed": true,
@@ -1650,8 +1650,8 @@
     "no date",
     "until gold reopens"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Whether gold funds have reopened; review cadence before quoting it",
+   "status": "time-sensitive",
+   "verify": "Whether gold funds have reopened.",
    "evidence": "6 email replies, latest 2026-12; Amee KB03 (agrees: future alert, no fixed date)",
    "changed": false,
    "topic": "arbitrage-parking",
@@ -1775,7 +1775,7 @@
     "liquid fund",
     "separate"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "Any named emergency fund",
    "evidence": "2 email replies, latest 2026-11; Amee KB03, KB24 (emergency not parking), D06 (partial)",
    "changed": false,
@@ -1806,7 +1806,7 @@
     "EMI",
     "job loss"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "Which month-count to quote; see conflict in History. Use 12 months unless the case is job-uncertain.",
    "evidence": "16 email replies, latest 2026-12; Amee KB18, emergency-corpus-guidance (agrees)",
    "changed": true,
@@ -2346,7 +2346,7 @@
     "wait time",
     "recreated plan"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "Current turnaround for revised plans.",
    "evidence": "4 email replies, latest 2026-11; Amee none (not covered)",
    "changed": false,
@@ -2540,8 +2540,8 @@
     "add SIP manually",
     "confirm SIPs"
    ],
-   "status": "needs-owner-decision",
-   "verify": "None",
+   "status": "current",
+   "verify": "None.",
    "evidence": "1 email replies, latest 2026-11; Amee KB05 (agrees and extends; the process description is reviewer-supplied product guidance, not an audited API claim)",
    "changed": false,
    "topic": "existing-sips",
@@ -3411,8 +3411,8 @@
     "30-35% overlap",
     "overlap scrutiny"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Which overlap metric (weight-based per SEBI Annexure 1A, not company counts), the date, and the pair; any numeric threshold",
+   "status": "current",
+   "verify": "None.",
    "evidence": "6 email replies, latest 2026-11; Amee KB02, D01 (agrees on 30-35%; the 60% boundary remains unverified in Amee and appears in a single email)",
    "changed": true,
    "topic": "fund-count-overlap",
@@ -3539,8 +3539,8 @@
     "high exposure",
     "trim fund"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Portfolio-size band and the target in the matched plan; the band table is process guidance, not a code audit",
+   "status": "current",
+   "verify": "Portfolio-size band and the target in the matched plan.",
    "evidence": "7 email replies, latest 2026-11; Amee KB25 (extended by emails; agrees with 22.5%)",
    "changed": true,
    "topic": "fund-count-overlap",
@@ -3885,8 +3885,8 @@
     "payment link",
     "demat"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Whether the OTP step is still done via the concierge (see owner question), form link, 2-3 hour folio timing",
+   "status": "time-sensitive",
+   "verify": "Form link and the 2-3 hour folio timing.",
    "evidence": "20 email replies, latest 2026-11; Amee global-concierge-introductions (agrees on Aslam); D10 (conflict on OTP) - extended",
    "changed": true,
    "topic": "global-gift",
@@ -4084,7 +4084,7 @@
     "link later",
     "show in app"
    ],
-   "status": "needs-owner-decision",
+   "status": "time-sensitive",
    "verify": "Whether mapping of self-opened folios is possible and whether in-app linking has been built (open decision D15)",
    "evidence": "8 email replies, latest 2026-12; Amee D15 (pending; agrees that support must be confirmed)",
    "changed": false,
@@ -4910,7 +4910,7 @@
     "external gold",
     "trim gold"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "The plan's own gold percentage; the owner's final guidance range and denominator.",
    "evidence": "6 email replies, latest 2026-11; Amee KB04 (agrees partly, conflict)",
    "changed": true,
@@ -5402,7 +5402,7 @@
     "2x wealth",
     "20 years"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "Do not quote the figures; fees-versus-value basis is unresolved (open decision D03, candidate Q14).",
    "evidence": "1 email replies, latest 2026-07; Amee KB06, D03 (extended)",
    "changed": false,
@@ -5425,7 +5425,7 @@
     "risk-profile buckets",
     "delivered returns"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "Basis, period, benchmark and whether net of fees.",
    "evidence": "2 email replies, latest 2026-10; Amee D03 (not covered)",
    "changed": false,
@@ -5626,8 +5626,8 @@
     "waitlist",
     "beta"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Minimum AUM (Rs 20 lakh vs Rs 25 lakh), fee range and waitlist status. Do not quote the minimum until the owner confirms.",
+   "status": "time-sensitive",
+   "verify": "Infinite pricing (0.5-0.75% + GST).",
    "evidence": "9 email replies, latest 2026-11; Amee topic-coverage Q05 (not covered)",
    "changed": true,
    "topic": "membership",
@@ -5870,8 +5870,8 @@
     "reevaluated",
     "allocation plan priority"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Review cadence; owner to confirm six-monthly vs quarterly. Amee also says review claims must match verified service commitments.",
+   "status": "current",
+   "verify": "None.",
    "evidence": "9 email replies, latest 2026-11; Amee KB06, elite-prime-positioning-reference (agrees on six months plus active review)",
    "changed": false,
    "topic": "membership",
@@ -5999,7 +5999,7 @@
     "wealth creation",
     "de-risking"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "The Rs 75 lakh gate is a reviewer communication rule, not an eligibility rule. Emails show Infinite minimums of Rs 20-25 lakh and Prateek pointing members who ask for 1:1 help to Infinite regardless, so the gate applies only to volunteering it.",
    "evidence": "4 email replies, latest 2026-11; Amee KB20 (partly superseded: replies point asking members to Infinite without the Rs 75 lakh gate)",
    "changed": false,
@@ -6236,8 +6236,8 @@
     "ongoing support",
     "reassessment"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Review cadence (six-monthly vs quarterly) is unresolved; check the owner decision before quoting. Do not promise automatic rebalancing.",
+   "status": "current",
+   "verify": "None. Do not promise automatic rebalancing.",
    "evidence": "28 email replies, latest 2026-12; Amee D04 (six-month review retained; extended)",
    "changed": true,
    "topic": "plan-status",
@@ -6501,8 +6501,8 @@
     "stop SIP",
     "first plan gold issue"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Stated thresholds differ: 15% (stop further allocation, Oct 2026) and about 25% (too high, Dec 2026). Check with owner before quoting a number.",
+   "status": "current",
+   "verify": "None.",
    "evidence": "3 email replies, latest 2026-12; Amee KB15 (extended)",
    "changed": true,
    "topic": "plan-status",
@@ -6782,8 +6782,8 @@
     "combined holdings",
     "too many funds"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Cadence unresolved.",
+   "status": "current",
+   "verify": "None.",
    "evidence": "1 email replies, latest 2026-12; Amee none (not covered)",
    "changed": false,
    "topic": "plan-status",
@@ -6959,7 +6959,7 @@
     "step by step",
     "phased"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "Which order the owner wants quoted (see Open questions)",
    "evidence": "9 email replies, latest 2026-11; Amee KB01, KB05 (not covered on order; KB05 agrees on aligning SIPs via Active SIPs)",
    "changed": true,
@@ -7581,8 +7581,8 @@
     "sub-profiles",
     "variants"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Whether a Very Conservative profile exists; number of variants per strategy",
+   "status": "current",
+   "verify": "Number of variants per strategy.",
    "evidence": "2 email replies, latest 2026-11; Amee not covered",
    "changed": false,
    "topic": "risk-profile",
@@ -7657,7 +7657,7 @@
     "assumed return",
     "expected return"
    ],
-   "status": "needs-owner-decision",
+   "status": "current",
    "verify": "None",
    "evidence": "1 email replies, latest 2026-11; Amee open-decisions D03 (conflicts with the single email claim; pending)",
    "changed": false,
@@ -8714,8 +8714,8 @@
     "mismatch",
     "SIP figures"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Do not promise a call by default; this is a case-by-case exception. See open question.",
+   "status": "current",
+   "verify": "Never promise a call in a draft; flag for a human.",
    "evidence": "6 email replies, latest 2026-11; Amee KB17, topic-coverage Q06 (extended; Amee only says do not invent a call)",
    "changed": false,
    "topic": "support-call",
@@ -8738,8 +8738,8 @@
     "callback assistance",
     "SLA"
    ],
-   "status": "needs-owner-decision",
-   "verify": "Callback assistance existence, response time and customer care hours.",
+   "status": "current",
+   "verify": "None.",
    "evidence": "1 email replies, latest 2026-11; Amee not covered",
    "changed": false,
    "topic": "support-call",

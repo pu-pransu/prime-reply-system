@@ -153,4 +153,5 @@ The Ideal SIP Plan amount is the total monthly budget including SIPs already run
 - **Evidence:** 2 email replies, latest 2026-11; Amee KB09 (agrees)
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

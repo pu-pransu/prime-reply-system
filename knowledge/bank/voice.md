@@ -141,4 +141,5 @@ Prateek writes warm, plain, structured replies: Hi first name, a short acknowled
 - **Evidence:** 0 email replies; Amee style-guide, examples editing rule (agrees)
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

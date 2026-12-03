@@ -43,9 +43,10 @@ In Prime plans an arbitrage fund can hold money earmarked for gold (UTI Arbitrag
 - **Customers also ask:** "Can I replace UTI Arbitrage with another arbitrage fund?"; "Can I use different arbitrage funds for gold and global and have Prime track them?"; "The recommended arbitrage fund has a high minimum on my platform"; "I used a different arbitrage fund and the app shows it as excluded"; "Is there an alternative to UTI Arbitrage?"
 - **Keywords:** replace UTI Arbitrage, different arbitrage fund, Edelweiss, Tata, Invesco India Arbitrage, alternative, substitute, tracking, designated fund, high minimum, excluded
 - **Answer:** Default answer: keep the designated fund. UTI Arbitrage identifies the gold-earmarked money and Baroda BNP Paribas Arbitrage identifies the global-earmarked money; the product uses that specific fund to track the amount and generate later recommendations, and other arbitrage funds may not be recognised. This is not a judgement on the alternative fund. A different fund may disrupt identification and later Allocation Plan recommendations. A member who uses another fund must keep their own record of gold and global amounts, especially if mixing other money into the same fund, and the plan keeps showing the designated fund. Emergency arbitrage holdings must stay separate and not be counted toward parking. Exception seen in replies: when the recommended fund has a high minimum on the member's platform, Invesco India Arbitrage Fund (Direct Growth, Rs 1,000 initial and Rs 1,000 SIP) was approved as a substitute; it replaces, not adds to, the UTI Arbitrage allocation, the money stays earmarked for gold, and the team can update the plan so the substitute shows as the parking fund instead of excluded.
+- **Decision (owner, 3 Dec 2026):** Keep the designated fund by default. Invesco India Arbitrage is allowed only when the platform minimum blocks the designated fund, and then the member tracks the earmarked amount.
 - **Say it like this:** "Prime uses UTI Arbitrage to mark money earmarked for gold, so using a different fund would leave that amount outside plan tracking."
 - **Verify before quoting:** Whether Invesco India Arbitrage is still an approved substitute and its current minimums; do not offer it unless the platform minimum is the actual blocker
-- **Status:** needs-owner-decision
+- **Status:** time-sensitive
 - **Evidence:** 12 email replies, latest 2026-11; Amee KB03 (agrees on default; Invesco exception not covered)
 - **History:** Until 2026-11: some replies (2026-10 and 2026-11) approved Invesco India Arbitrage as an alternative to UTI Arbitrage. Most 2026-11 replies say to keep the designated fund, with the Invesco exception only where a platform minimum blocks it; conflict kept for the owner.
 
@@ -84,9 +85,10 @@ In Prime plans an arbitrage fund can hold money earmarked for gold (UTI Arbitrag
 ## AP-09 · Is the arbitrage holding temporary? How long until gold funds reopen, and will the parking be reviewed?
 - **Customers also ask:** "Is the arbitrage fund investment temporary or long term?"; "Where do I put gold money while gold funds are closed?"; "What if gold funds stay closed?"
 - **Keywords:** temporary, how long, gold funds reopen, review, quarterly review, no date, until gold reopens
-- **Answer:** Yes, it is temporary parking until gold funds reopen for fresh investment. There is no confirmed date and no automatic switch; the member is alerted when money can move. While gold funds are closed, accumulate the gold-earmarked amount in the arbitrage fund and move it when they reopen. One December reply said parking is reviewed with the periodic portfolio review (stated as quarterly there). If the member would rather buy a gold ETF themselves, select No for gold through mutual funds in Reset Strategy so money is not set aside twice.
-- **Verify before quoting:** Whether gold funds have reopened; review cadence before quoting it
-- **Status:** needs-owner-decision
+- **Answer:** Yes, it is temporary parking until gold funds reopen for fresh investment. There is no confirmed date and no automatic switch; the member is alerted when money can move. While gold funds are closed, the gold-earmarked amount accumulates in the arbitrage fund and is moved when they reopen. The parking is looked at as part of the periodic portfolio review. If the member would rather buy a gold ETF themselves, they should select No for gold through mutual funds in Reset Strategy so money is not set aside twice.
+- **Decision (owner, 3 Dec 2026):** Use 'periodic review'; say six months only if asked.
+- **Verify before quoting:** Whether gold funds have reopened.
+- **Status:** time-sensitive
 - **Evidence:** 6 email replies, latest 2026-12; Amee KB03 (agrees: future alert, no fixed date)
 
 ## AP-10 · Can I keep gold-earmarked money in arbitrage to avoid capital gains tax when gold funds reopen? What costs apply when I move parked money?
@@ -125,12 +127,11 @@ In Prime plans an arbitrage fund can hold money earmarked for gold (UTI Arbitrag
 - **Customers also ask:** "Can I use arbitrage for emergency funds?"; "Is my emergency arbitrage counted toward parking?"
 - **Keywords:** emergency fund, emergency arbitrage, park for equity, reserve, liquid fund, separate
 - **Answer:** Emergency money must stay separate and is not counted toward gold or global parking; keep an emergency arbitrage holding out of the parking record. Amee's guidance is 12 months of living expenses in a separate arbitrage or liquid fund outside the core portfolio. A named emergency fund needs a current approved recommendation. Prime's parking funds are designated only for gold and global earmarks; no email replies cover using arbitrage to park money for future general equity investments, and moving parking into equity changes the intended asset mix.
+- **Decision (owner, 3 Dec 2026):** Emergency money: 12 months of expenses in a separate liquid or arbitrage fund outside the core portfolio, never counted as gold or global parking. Do not suggest arbitrage for parking future equity money.
 - **Verify before quoting:** Any named emergency fund
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 2 email replies, latest 2026-11; Amee KB03, KB24 (emergency not parking), D06 (partial)
 
 ## Open questions for the owner
-- AP-04: Most replies say keep UTI Arbitrage (gold) and Baroda BNP Paribas Arbitrage (global) because the product tracks them; a few (Oct-Nov) approved Invesco India Arbitrage as a substitute when the platform minimum blocks the recommended fund. The owner should say whether the substitute is still approved and when to offer it.
-- AP-09: One December reply says gold parking is reviewed in a quarterly portfolio review; no other reply states a cadence. Owner to confirm the review cadence before it is quoted.
-- AP-14: No email or Amee guidance on parking money for future general equity investments (topic Q35); owner to decide whether to say anything beyond keeping emergency money separate.
 
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

@@ -18,9 +18,10 @@ Prime focuses on long-term wealth creation. Emergency money is kept separately, 
 - **Customers also ask:** "How many months of expenses should I keep aside?"; "Do I need an emergency fund before investing?"; "My plan shows nothing for the emergency fund, do I need one?"; "Should emergency money come before risky assets?"
 - **Keywords:** emergency fund, emergency corpus, how many months, 12 months, living expenses, cushion, reserve, rainy day, contingency, buffer, EMI, job loss
 - **Answer:** Current guidance: keep 12 months of living expenses (essential expenses, including EMIs) in a separate reserve outside the core long-term portfolio, and build that buffer before committing more to equity. The emergency reserve comes first. If an existing reserve already covers 12 months nothing more is needed; if it falls short, top it up gradually through monthly contributions. This is the reviewer-approved instruction of 17 November 2026 and replaces earlier general six-to-ten-month wording. Prateek personally prefers more (12 to 24 months) when income or employment is uncertain. Do not ask for monthly expenses just to restate the 12-month rule; ask only if an actual amount or personalised assessment is needed.
+- **Decision (owner, 3 Dec 2026):** 12 months of living expenses.
 - **Say it like this:** "We recommend keeping 12 months of living expenses separate from your long-term investments."
 - **Verify before quoting:** Which month-count to quote; see conflict in History. Use 12 months unless the case is job-uncertain.
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 16 email replies, latest 2026-12; Amee KB18, emergency-corpus-guidance (agrees)
 - **History:** Until 2026-10: replies gave 6 to 12, 12 to 18, 12 to 24 months and 'at least six months as the standard rule'. Replaced by newer replies (2026-11/2026-12) and the 17 Nov 2026 reviewer instruction at 12 months. Outliers still in 2026-11: one reply said 6 months of essential expenses, and one reply that said 12 also mentioned 12 to 18. Majority kept at 12 months.
 
@@ -107,4 +108,5 @@ Prime focuses on long-term wealth creation. Emergency money is kept separately, 
 - **Evidence:** 1 email replies, latest 2026-11; Amee none (not covered)
 
 ## Open questions for the owner
-- DE-01: Reserve size is 12 months by the 17 Nov 2026 instruction and most replies; one 2026-11 reply said 6 months and one mentioned 12 to 18. Confirm 12 months as the only figure (and whether the 12 to 24 months for job-uncertain cases may still be said).
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

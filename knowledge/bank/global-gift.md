@@ -51,8 +51,9 @@ Global exposure in Prime comes through one recommended fund: Parag Parikh IFSC N
 - **Customers also ask:** "What is the process after a call with the Global Concierge?"; "How do I start Nasdaq (GIFT City) investment?"; "What happens after my GIFT City folio is created?"; "Who helps me onboard?"; "Do I need a foreign brokerage or separate demat account?"
 - **Keywords:** onboarding, concierge, Aslam, form, Google form, PAN, Aadhaar, photograph, cancelled cheque, bank statement, CKYC, OTP, eSign, folio, payment link, demat
 - **Answer:** It is a manual, concierge-run process. (1) The member fills the Google form with PAN, Aadhaar (front and back), a recent photograph and bank proof (cancelled cheque or 6 months' statement), and books a call slot. (2) CKYC verification via an OTP shared with the concierge so PPFAS can fetch KYC. (3) PPFAS emails an eSign form to verify the details. (4) The folio is usually created 2-3 hours after eSign, with an email confirmation. (5) The concierge raises the investment and PPFAS emails a payment link. The member gets email updates at each step. No foreign brokerage account or separate demat is needed. PowerUp partners with PPFAS so the member does not have to do the paperwork alone. The concierge contact is Aslam Parbez (Elite Prime Global Concierge); in October replies Saurav Karmakar from the team was also looped in. Where the concierge is actually being introduced, follow the Aslam introduction rule (introduce as @Aslam and add him to the draft recipients; do not claim he has already contacted the member).
-- **Verify before quoting:** Whether the OTP step is still done via the concierge (see owner question), form link, 2-3 hour folio timing
-- **Status:** needs-owner-decision
+- **Decision (owner, 3 Dec 2026):** Follow the concierge process, but the CKYC OTP is given only during the concierge call, never by email.
+- **Verify before quoting:** Form link and the 2-3 hour folio timing.
+- **Status:** time-sensitive
 - **Evidence:** 20 email replies, latest 2026-11; Amee global-concierge-introductions (agrees on Aslam); D10 (conflict on OTP) - extended
 - **History:** Until 2026-10: replies named Saurav Karmakar as the concierge contact. Replaced by newer replies (2026-11) naming Aslam Parbez.
 
@@ -109,8 +110,9 @@ Global exposure in Prime comes through one recommended fund: Parag Parikh IFSC N
 - **Customers also ask:** "What is the difference between a folio I create and one via PowerUp?"; "Can PowerUp show my GIFT City holding if I created the folio directly?"; "Can I invest later directly with PPFAS?"
 - **Keywords:** self-created folio, direct PPFAS, broker code, tracking, not mapped, CAMS, link later, show in app
 - **Answer:** Not recommended. The only difference is the broker code. A folio opened through PowerUp carries PowerUp's broker code, so PPFAS/CAMS share data and the investments show in the app and can be serviced. A folio created directly has no broker code, so PowerUp cannot track or show it and it will not update the plan. The team can check with PPFAS whether an existing folio can be moved to the broker code; do not promise it. Direct investing also means INR amounts are not received, which hurts rupee tracking.
+- **Decision (owner, 3 Dec 2026):** Linking a self-opened folio is 'we'll check with PPFAS', never a promise.
 - **Verify before quoting:** Whether mapping of self-opened folios is possible and whether in-app linking has been built (open decision D15)
-- **Status:** needs-owner-decision
+- **Status:** time-sensitive
 - **Evidence:** 8 email replies, latest 2026-12; Amee D15 (pending; agrees that support must be confirmed)
 
 ## GL-13 · When will my GIFT City investment show in the PowerUp app, and how is it tracked?
@@ -203,5 +205,5 @@ Global exposure in Prime comes through one recommended fund: Parag Parikh IFSC N
 - **History:** Until 2026-10: replies said global equity would be introduced 'when a suitable opportunity arises' and the team would inform the member. Replaced by newer replies (2026-11) recommending the GIFT City route now.
 
 ## Open questions for the owner
-- GL-05 / GL-12: Emails say the CKYC OTP is shared with the concierge and a self-opened folio may be moved to PowerUp's broker code, but Amee's open decisions D10 and D15 say not to request OTPs by email/WhatsApp and not to promise linking until confirmed. Emails were followed here; the owner should confirm the approved secure onboarding route and whether mapping/linking can be promised.
 
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

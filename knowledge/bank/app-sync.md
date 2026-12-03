@@ -145,4 +145,5 @@ Holdings come from MF Central transaction data; SIPs are inferred and can be wro
 - **Evidence:** 2 email replies, latest 2026-07; Amee none (not covered)
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

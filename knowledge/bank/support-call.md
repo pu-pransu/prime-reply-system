@@ -44,18 +44,20 @@ Prime support is email-only with Prateek and Arush as portfolio coaches; schedul
 ## SC-04 · I am confused or frustrated and want someone to call me. What happens?
 - **Customers also ask:** "Can someone call me to explain my portfolio?"; "Can I get a call with an executive to fix plan mismatches?"; "My promised callback never came"; "I am confused by the SIP figures"
 - **Keywords:** callback, confused, call me, executive call, frustrated, escalate, team member looped in, mismatch, SIP figures
-- **Answer:** When a customer is confused, upset or has a plan mismatch, Prateek apologises briefly (for example that the instructions have been confusing), keeps the reply very short, and loops in a named team member (Tom Jose in support, tagged in the reply) to arrange a callback, with a follow-up email afterwards, even though scheduled phone reviews are not part of Prime. If a promised callback was missed, staff apologise, say it is not the standard they set, and confirm a team member has followed up.
+- **Answer:** Prime support is over email. If a member just asks for a call, reply warmly that they can write to us directly with any question and we will answer in detail by email. Handle the actual question in the same reply if there is one. A callback is an exception only for a member who is clearly very frustrated or upset. The draft must never promise one; flag the case for the human reviewer, who decides whether to arrange a call (support colleagues such as Tom have done this). If a promised callback was missed, apologise, say it is not the standard we set, and confirm someone will follow up.
+- **Decision (owner, 3 Dec 2026):** If the member simply asks for a call, reply that they can email us directly with any query, because Prime support is over email. A callback is only for a member who is clearly very frustrated or upset; even then the draft must not promise one. Flag it for the human reviewer to decide.
 - **Say it like this:** "I'm sorry the SIP figures and other instructions have been confusing."
-- **Verify before quoting:** Do not promise a call by default; this is a case-by-case exception. See open question.
-- **Status:** needs-owner-decision
+- **Verify before quoting:** Never promise a call in a draft; flag for a human.
+- **Status:** current
 - **Evidence:** 6 email replies, latest 2026-11; Amee KB17, topic-coverage Q06 (extended; Amee only says do not invent a call)
 
 ## SC-05 · How fast is support, and what is the Prime callback assistance?
 - **Customers also ask:** "What are customer care hours?"; "Is there a response time commitment?"
 - **Keywords:** response time, 48 hours, customer care hours, 7 AM to 11 PM, WhatsApp support, callback assistance, SLA
-- **Answer:** One November 2026 reply said the Prime callback assistance feature has a 48-hour response time, and that customer care is available daily from 7:00 AM to 11:00 PM, including on WhatsApp for immediate responses. This conflicts with the many replies saying Prime has no scheduled calls, so quote it only after the owner confirms.
-- **Verify before quoting:** Callback assistance existence, response time and customer care hours.
-- **Status:** needs-owner-decision
+- **Answer:** Prime support is by email; do not quote a callback feature, callback response time or customer-care hours. If the member asks for a call, follow SC-04.
+- **Decision (owner, 3 Dec 2026):** Do not quote 'Prime callback assistance', a 48-hour callback time or customer-care hours. Prime support is by email.
+- **Verify before quoting:** None.
+- **Status:** current
 - **Evidence:** 1 email replies, latest 2026-11; Amee not covered
 
 ## SC-06 · Why does Prateek ask for my registered mobile number or email?
@@ -159,5 +161,5 @@ Prime support is email-only with Prateek and Arush as portfolio coaches; schedul
 - **Evidence:** 4 email replies, latest 2026-11; Amee KB17 (agrees)
 
 ## Open questions for the owner
-- SC-04: Callback policy: most November to December replies say Prime has no calls (email only), but several November replies arrange a callback for confused or frustrated members. Confirm when a callback may be offered.
-- SC-05: Lone November reply describes a Prime 'callback assistance' feature with 48-hour response and care hours 7 AM-11 PM; all other replies say email only. Confirm before use.
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

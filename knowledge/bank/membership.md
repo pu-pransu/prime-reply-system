@@ -71,8 +71,9 @@ Elite Prime is the app-led, expert-built asset-allocation tier above Elite; Infi
 - **Customers also ask:** "What are the eligibility and pricing for Infinite?"; "What is the minimum AUM for Infinite?"; "Is there a waitlist?"; "How is the Infinite fee charged?"
 - **Keywords:** Infinite fee, minimum AUM, 20 lakh, 25 lakh, 0.5%, 0.75%, GST, quarterly, waitlist, beta
 - **Answer:** Infinite is priced at 0.5% + GST to 0.75% + GST of AUM depending on AUM, charged quarterly on the average AUM for the quarter. The minimum AUM has been quoted inconsistently: most replies from January to November 2026 say Rs 20 lakh, but two November replies say Rs 25 lakh and one October reply says Rs 50 lakh. In January 2026 Prateek explained that below the minimum the fee and value added do not make sense, and smaller members were advised to stay on Elite and follow the rebalancing plans. A beta waitlist runs to maintain service quality.
-- **Verify before quoting:** Minimum AUM (Rs 20 lakh vs Rs 25 lakh), fee range and waitlist status. Do not quote the minimum until the owner confirms.
-- **Status:** needs-owner-decision
+- **Decision (owner, 3 Dec 2026):** The Infinite minimum is Rs 20 lakh.
+- **Verify before quoting:** Infinite pricing (0.5-0.75% + GST).
+- **Status:** time-sensitive
 - **Evidence:** 9 email replies, latest 2026-11; Amee topic-coverage Q05 (not covered)
 - **History:** Until 2025-12: pricing announced as 0.5% + GST to 0.75% + GST, 'coming soon' with a beta list. Rs 20 lakh minimum stated Jan to Nov 2026; Rs 25 lakh appears in 2026-11.
 
@@ -147,9 +148,10 @@ Elite Prime is the app-led, expert-built asset-allocation tier above Elite; Infi
 ## MB-16 · How often is the plan reviewed, and will rebalancing continue?
 - **Customers also ask:** "Is the review quarterly or six-monthly?"; "Will I keep getting Rebalancing Plans?"; "Is the portfolio monitored continuously?"
 - **Keywords:** review frequency, six months, 6 months, quarterly, rebalancing, review, reevaluated, allocation plan priority
-- **Answer:** The majority answer is a full portfolio review every six months, with changes recommended when required and when the member's circumstances change. Rebalancing Plans continue to arrive, but the Prime Allocation Plan should be prioritised over the Rebalancing Plan because it considers the overall portfolio. Two November replies said 'quarterly'; they conflict with the many six-month replies and are treated as outliers.
-- **Verify before quoting:** Review cadence; owner to confirm six-monthly vs quarterly. Amee also says review claims must match verified service commitments.
-- **Status:** needs-owner-decision
+- **Answer:** The portfolio is reviewed periodically (every six months, if the member asks how often), with changes recommended when required and when the member's circumstances change. Rebalancing Plans continue to arrive, but the Prime Allocation Plan should be prioritised over the Rebalancing Plan because it considers the overall portfolio.
+- **Decision (owner, 3 Dec 2026):** Say six months only if asked how often; otherwise say periodically. Never say quarterly.
+- **Verify before quoting:** None.
+- **Status:** current
 - **Evidence:** 9 email replies, latest 2026-11; Amee KB06, elite-prime-positioning-reference (agrees on six months plus active review)
 
 ## MB-17 · Is Prime SEBI registered? Does PowerUp earn commission from fund houses?
@@ -188,8 +190,9 @@ Elite Prime is the app-led, expert-built asset-allocation tier above Elite; Infi
 - **Customers also ask:** "Can Prime plan my retirement or child's education goal?"; "Does Prime do SWP planning?"; "Can you plan my family's wealth together?"
 - **Keywords:** goal based, goal planning, retirement, SWP, Infinite threshold, 75 lakh, wealth creation, de-risking
 - **Answer:** Prime has no separate goal-based plans currently; it focuses on long-term wealth creation (5 to 10 years or more) through asset allocation. Dedicated goal portfolios and de-risking towards a fixed date, and SWP planning, belong to Infinite. If a family wants its wealth planned as one combined portfolio, that is Infinite, not Prime. Amee's communication rule: volunteer Infinite only where the verified portfolio is strictly above Rs 75 lakh and a relevant need exists; omit it at or below that or when size is unknown.
+- **Decision (owner, 3 Dec 2026):** Mention Infinite when the member asks for family or goal planning. Volunteer it unprompted only above Rs 75 lakh.
 - **Verify before quoting:** The Rs 75 lakh gate is a reviewer communication rule, not an eligibility rule. Emails show Infinite minimums of Rs 20-25 lakh and Prateek pointing members who ask for 1:1 help to Infinite regardless, so the gate applies only to volunteering it.
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 4 email replies, latest 2026-11; Amee KB20 (partly superseded: replies point asking members to Infinite without the Rs 75 lakh gate)
 
 ## MB-22 · Can Prime include NPS, stocks, SIFs or other assets? Why only mutual funds?
@@ -257,6 +260,5 @@ Elite Prime is the app-led, expert-built asset-allocation tier above Elite; Infi
 - **Evidence:** 0 email replies; Amee verification-register (not covered by emails; kept as written)
 
 ## Open questions for the owner
-- MB-07: Infinite minimum AUM: Rs 20 lakh (Jan, Sep, Oct and one Nov reply) vs Rs 25 lakh (two Nov replies) vs Rs 50 lakh (one Oct reply). Newest month has 2 for 25L and 1 for 20L; confirm the current minimum.
-- MB-16: Review frequency: two Nov replies say a quarterly full review; the majority (including other Nov replies) say every six months. Six months kept.
-- MB-21: Amee's rule says never mention Infinite at or below Rs 75 lakh; emails mention it to members who ask for hand-holding or family planning, and quote a Rs 20-25 lakh minimum. Confirm whether the gate still applies to unprompted mentions.
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

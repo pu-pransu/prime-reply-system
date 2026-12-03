@@ -80,4 +80,5 @@ Account details are mostly updated manually by Ops for future investments; exist
 - **Evidence:** 1 email replies, latest 2026-10; Amee not covered
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

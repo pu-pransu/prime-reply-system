@@ -54,8 +54,9 @@ The Allocation Plan acts on money already invested; the Ideal SIP Plan directs f
 - **Customers also ask:** "Where do I start? The plans feel overwhelming"; "What is the right order for SIPs, switches and a lumpsum?"; "Which first, rebalancing or Allocation Plan?"; "How do I run the Allocation Plan and the Regular-to-Direct plan together?"
 - **Keywords:** order, sequence, which first, where to start, SIP first, switches first, lumpsum, regular to direct, R2D, overwhelming, step by step, phased
 - **Answer:** Replies agree that the three tools are separate (Allocation Plan for existing money, Ideal SIP Plan for monthly money, Lump Sum Invest only for new one-off money), a lumpsum is never required just because the customer has an Allocation Plan, switches are one at a time following the app's amounts and schedule, and most transfers are spread over about three months separately from the monthly SIP budget. The order differs between replies. Majority of the 2026-11 replies: start with the Allocation Plan for existing holdings, then align monthly SIPs with the Ideal SIP Plan, then use the Lump Sum tool for any fresh money. Several 2026-11 replies and the 2026-10 replies say the opposite for the first two steps: set up or modify SIPs first because they are easily changed, then do the switches, then the lumpsum. A phased approach is fine if the customer cannot start SIPs yet. If the customer also has a Regular-to-Direct plan, do the Prime Allocation Plan first at the amounts and timing in the app, refresh the portfolio after settlement, then follow the R2D plan on the updated holdings. First-time walkthrough in the app: refresh the portfolio, check Portfolio, Active Funds, Active SIPs (add or correct SIPs), then open SIP Plan, Your plan.
+- **Decision (owner, 3 Dec 2026):** Follow the November replies: start with the Allocation Plan, then set up the Ideal SIP Plan SIPs. Lumpsum only for genuinely new money.
 - **Verify before quoting:** Which order the owner wants quoted (see Open questions)
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 9 email replies, latest 2026-11; Amee KB01, KB05 (not covered on order; KB05 agrees on aligning SIPs via Active SIPs)
 - **History:** 2026-10: SIPs first, then Allocation Plan, then lumpsum. 2026-11: split between Allocation Plan first (majority) and SIPs first.
 
@@ -181,5 +182,5 @@ The Allocation Plan acts on money already invested; the Ideal SIP Plan directs f
 - **Evidence:** 0 email replies; Amee read-and-reconcile-the-plan (carried over)
 
 ## Open questions for the owner
-- PD-05 Execution order: 2026-11 replies split between Allocation Plan first (majority) and SIPs first (as also said in 2026-10). Owner to confirm one order to quote.
-- PD-03 Rebalancing: a 2026-10 reply said keep acting on Off-track or Out-of-form rebalancing recommendations; later replies say Prime wins and do not run both. Resolved by recency (Prime wins); owner may confirm the Off-track exception is gone.
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

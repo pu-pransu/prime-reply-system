@@ -29,31 +29,5 @@ Rules: an email reply beats the older knowledge bank, and the newest email beats
 | Support, calls and getting help as a Prime member | `knowledge/bank/support-call.md` | 17 | Answers whether Prime members can get calls, who they contact, what the AI coach is, and how complaints and callbacks are handled. |
 | Prateek voice and style guide | `knowledge/bank/voice.md` | 15 | Style guide for writing customer replies in Prateek Jindal's voice: openings, structure, tone for complaints, apologies, refusals and closings. |
 
-Total entries: 324. Time-sensitive: 121. Needing an owner decision: 24.
+Total entries: 324. Time-sensitive: 126. Needing an owner decision: 0.
 
-## Needs an owner decision
-
-- `AP-04` Can I use a different arbitrage fund than the one in my plan (for example Edelweiss, Tata, or one with a lower minimum on my platform)?
-- `AP-09` Is the arbitrage holding temporary? How long until gold funds reopen, and will the parking be reviewed?
-- `AP-14` Can I use an arbitrage fund to park my emergency money or money for future equity investments?
-- `DE-01` How much emergency fund should I keep?
-- `EX-09` How long does the revised plan take after an exclusion or reset?
-- `ES-06` The app says 'No SIPs to stop' or lists a SIP that is not active. What should I do?
-- `FC-05` Is there an overlap percentage that is too high?
-- `FC-10` How much of my portfolio can one fund hold? Why is a single fund capped around 22.5%?
-- `GL-05` How does GIFT City onboarding with the Global Concierge work, step by step?
-- `GL-12` Can I invest in the GIFT fund myself on the PPFAS site or app and link it to PowerUp later?
-- `GS-06` How much gold should I hold overall?
-- `MP-10` Is invest-and-forget a good strategy, and what value does Prime add?
-- `MP-11` Has the live portfolio alpha been 5-10%?
-- `MB-07` What does Infinite cost and what is the minimum portfolio?
-- `MB-16` How often is the plan reviewed, and will rebalancing continue?
-- `MB-21` Does Prime offer goal-based plans, and when should Infinite be mentioned?
-- `PS-01` How often is my Prime plan reviewed?
-- `PS-10` Why did the plan change after I followed the previous recommendation, or why does a stop-SIP recommendation appear and disappear?
-- `PS-21` Combined holdings: will you recommend simplifying them?
-- `PD-05` In what order should I execute the plans: SIPs first, the Allocation Plan switches first, or the lumpsum?
-- `RP-07` What risk profiles exist, and can I see one level lower or higher?
-- `RP-10` What returns does the Balanced (or any) strategy assume, and is there an alpha target?
-- `SC-04` I am confused or frustrated and want someone to call me. What happens?
-- `SC-05` How fast is support, and what is the Prime callback assistance?

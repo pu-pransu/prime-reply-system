@@ -98,19 +98,20 @@ No return is guaranteed. The only numeric claim is an aim of about 2 to 3 percen
 - **Customers also ask:** "What value does Prime add after fees and expense ratios?"; "Why pay for advice?"
 - **Keywords:** invest and forget, value add, advisory fee, expense ratio, managed portfolio, extra returns, 2x wealth, 20 years
 - **Answer:** Prateek says invest-and-forget is not a strategy, and that professionally managed portfolios usually generate about 3-4% extra returns, which could mean around 2x the wealth over 20 years. This is a single 2026-07 reply, older than the 2 to 3 point aim now used (MP-01), and no reply nets it against fees. Do not quote the 3-4% or 2x figures; use the MP-01 aim and the explanation of personalised research and discipline.
+- **Decision (owner, 3 Dec 2026):** Do not quote the 3-4% or 2x figures, or any return figure. Explain the method only.
 - **Verify before quoting:** Do not quote the figures; fees-versus-value basis is unresolved (open decision D03, candidate Q14).
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 1 email replies, latest 2026-07; Amee KB06, D03 (extended)
 
 ## MP-11 · Has the live portfolio alpha been 5-10%?
 - **Customers also ask:** "What alpha has Prime actually delivered?"; "Do you have performance numbers?"
 - **Keywords:** live alpha, 5-10%, track record, actual performance, risk-profile buckets, delivered returns
 - **Answer:** Two 2026-10 replies said live portfolio alpha has been 5-10% across risk-profile buckets, immediately adding it is not a promise and that the long-term objective is about 3% alpha. No later reply repeats the figure, and later replies state only the 2 to 3 point aim. Do not quote the 5-10% unless the owner confirms the basis, period and benchmark.
+- **Decision (owner, 3 Dec 2026):** Do not quote the 5-10% live alpha, or any alpha figure.
 - **Verify before quoting:** Basis, period, benchmark and whether net of fees.
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 2 email replies, latest 2026-10; Amee D03 (not covered)
 
 ## Open questions for the owner
-- MP-10: A 2026-07 reply said professionally managed portfolios add about 3-4% (about 2x wealth over 20 years); superseded by the 2 to 3 point aim, but the value-for-fees explanation is unresolved (D03/Q14).
-- MP-11: Two 2026-10 replies cited live alpha of 5-10%; not repeated since. Confirm whether it may be quoted.
-- MP-01: Confirm benchmark, measurement period and gross/net basis for the 2 to 3 point aim (D03).
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

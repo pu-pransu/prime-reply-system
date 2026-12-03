@@ -190,4 +190,5 @@ The Allocation Plan moves existing money only when the portfolio benefit clearly
 - **History:** None
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

@@ -17,10 +17,11 @@ Plans live in the app (Prime Insights). Holdings refresh and Reset Strategy are 
 ## PS-01 · How often is my Prime plan reviewed?
 - **Customers also ask:** "How often is my allocation reviewed?"; "Will you tell me when something needs to change?"; "Is the review quarterly or six-monthly?"; "What ongoing support do I get after implementing the plan?"; "What if my circumstances or markets change before the next review?"
 - **Keywords:** review, reviewed, how often, every 6 months, six months, quarterly, half-yearly, monitoring, rebalance, alert, drift, ongoing support, reassessment
-- **Answer:** Most replies (Sep-Nov 2026) say the full portfolio review is every six months, with ongoing monitoring in between. The member is alerted if a change is needed and decides whether to act. A review does not mean more switches or more funds each time. Earlier review happens on request (for example a change in personal circumstances) or on significant drift or a sharp market move; the member can also trigger a reassessment with Reset Strategy at the bottom of the Allocation page. Seven replies in Nov-Dec 2026 instead say the full review is quarterly (and one says combined holdings are simplified at each quarterly review). Until the owner confirms, quote six months and do not state 'quarterly'.
+- **Answer:** The portfolio is monitored on an ongoing basis and fully reviewed periodically. If the member asks how often, say every six months; otherwise just say periodically, and never say quarterly. The member is alerted if a change is needed and decides whether to act. A review does not mean more switches or more funds each time. An earlier review happens on request (for example a change in personal circumstances) or on significant drift or a sharp market move. The member can also trigger a reassessment with Reset Strategy at the bottom of the Allocation page.
+- **Decision (owner, 3 Dec 2026):** Answer: if the member asks how often, say the full portfolio review is every six months. Otherwise say the portfolio is reviewed periodically. Never say quarterly.
 - **Say it like this:** "We review your portfolio once every 6 months, and recommend changes in between only when they are meaningful."
-- **Verify before quoting:** Review cadence (six-monthly vs quarterly) is unresolved; check the owner decision before quoting. Do not promise automatic rebalancing.
-- **Status:** needs-owner-decision
+- **Verify before quoting:** None. Do not promise automatic rebalancing.
+- **Status:** current
 - **Evidence:** 28 email replies, latest 2026-12; Amee D04 (six-month review retained; extended)
 - **History:** Sep 2026: review on request, on significant drift, and once every 6 months. Nov-Dec 2026: seven replies say quarterly; the majority across Oct-Nov say six-monthly. Conflict kept open, see Open questions.
 
@@ -95,9 +96,10 @@ Plans live in the app (Prime Insights). Holdings refresh and Reset Strategy are 
 ## PS-10 · Why did the plan change after I followed the previous recommendation, or why does a stop-SIP recommendation appear and disappear?
 - **Customers also ask:** "Why did my second Prime plan differ from the first?"; "Why did my plan change between versions and stop SIPs vanish?"; "Does a reset or exclusion change the percentages?"
 - **Keywords:** plan changed after following, concentration limit, 15%, 25%, single fund limit, exclusion, satellite, denominator, stop SIP, first plan gold issue
-- **Answer:** Plans are always built on the latest portfolio, so the current recommendation is correct for the portfolio as it stands. If actions differed from the earlier plan (money went into a fund not in the plan, or suggested buys were skipped) a fund can breach the single-fund concentration limit and the new plan reduces it. A fund that goes above the 15% portfolio mark gets no further allocation. Excluding part of the portfolio as satellite shrinks the denominator, so remaining funds can cross 15% and a stop recommendation can appear in one version and vanish in another. Compare input versions and core holdings before attributing a changed SIP to rankings. The first plans issued at Prime launch had a gold allocation issue and were replaced; members were told to ignore the first one.
-- **Verify before quoting:** Stated thresholds differ: 15% (stop further allocation, Oct 2026) and about 25% (too high, Dec 2026). Check with owner before quoting a number.
-- **Status:** needs-owner-decision
+- **Answer:** Plans are always built on the latest portfolio, so the current recommendation is correct for the portfolio as it stands. If actions differed from the earlier plan (money went into a fund not in the plan, or suggested buys were skipped), a fund can breach the single-fund limit for the member's portfolio size (see FC-10) and the new plan reduces it, with no fresh money into that fund. Excluding part of the portfolio as satellite shrinks the denominator, so remaining funds can cross the limit, and a stop recommendation can appear in one version and vanish in another. Compare input versions and core holdings before attributing a changed SIP to rankings. The first plans issued at the Prime launch had a gold allocation issue and were replaced; those members were told to ignore the first plan.
+- **Decision (owner, 3 Dec 2026):** Single-fund limits follow the size-band table in FC-10. Do not quote 15% or 25%.
+- **Verify before quoting:** None.
+- **Status:** current
 - **Evidence:** 3 email replies, latest 2026-12; Amee KB15 (extended)
 - **History:** Oct 2026 reply gave 15% as the level where further allocation stops; Dec 2026 reply cited about 25% as too high for one fund. They may describe different rules; not reconciled.
 
@@ -185,9 +187,10 @@ Plans live in the app (Prime Insights). Holdings refresh and Reset Strategy are 
 ## PS-21 · Combined holdings: will you recommend simplifying them?
 - **Customers also ask:** "Will you consolidate my funds over time?"
 - **Keywords:** simplify, consolidate, combined holdings, too many funds
-- **Answer:** One reply says combined holdings are looked at at each review and simplification is recommended where it benefits the member. Reply wording used 'quarterly review'; see the unresolved review-cadence entry before quoting a frequency.
-- **Verify before quoting:** Cadence unresolved.
-- **Status:** needs-owner-decision
+- **Answer:** Combined holdings are looked at during the periodic review, and simplification is recommended where it benefits the member.
+- **Decision (owner, 3 Dec 2026):** Use 'periodic review'; say six months only if asked.
+- **Verify before quoting:** None.
+- **Status:** current
 - **Evidence:** 1 email replies, latest 2026-12; Amee none (not covered)
 
 ## PS-22 · When is Prime / Power Allocation launching, and what does the team need to build my plan? (historical)
@@ -200,6 +203,5 @@ Plans live in the app (Prime Insights). Holdings refresh and Reset Strategy are 
 - **History:** Feb 2026: Power Allocation expected March. Mar 2026: May. Jun 2026: manual plans by email. Aug-Sep 2026: Prime beta end Aug/early Sep, then 4-5 weeks, waitlist. Mid Oct 2026: rollout over 2-3 weeks. Replaced by Prime being live in the app (2026-10).
 
 ## Open questions for the owner
-- PS-01 Review cadence: most replies (Oct-Nov 2026) say every six months, but seven Nov-Dec 2026 replies say quarterly. Which is correct? Six months retained as the majority answer until owner confirms.
-- PS-10 Concentration thresholds: 15% (stop further allocation, Oct 2026) vs about 25% (too high, Dec 2026). Are these two different rules?
-- PS-21 Combined-holdings simplification wording depends on the review cadence (see PS-01).
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

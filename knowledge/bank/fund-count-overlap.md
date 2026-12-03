@@ -53,9 +53,10 @@ Prime plans split each category across complementary funds and hold retained exi
 ## FC-05 · Is there an overlap percentage that is too high?
 - **Customers also ask:** "What overlap is acceptable?"; "Is 60% overlap bad?"; "How do you check overlap?"
 - **Keywords:** overlap threshold, acceptable overlap, 60% overlap, high overlap, overlap limit, 30-35% overlap, overlap scrutiny
-- **Answer:** Overlap in the 30-40% range still leaves substantial differentiated exposure and does not by itself call for a change. One reply said much higher overlap, around 60% or more, would warrant closer scrutiny for concentration, and another said overlap is checked against a threshold when choosing funds, but no threshold value is stated in the replies. Present any figure as a case-specific snapshot, not a universal rule or a guarantee.
-- **Verify before quoting:** Which overlap metric (weight-based per SEBI Annexure 1A, not company counts), the date, and the pair; any numeric threshold
-- **Status:** needs-owner-decision
+- **Answer:** Some overlap between funds in the same category is normal: 30-40% still leaves substantial differentiated exposure and is fine. 60% overlap is the threshold at which a pair of funds warrants closer scrutiny for concentration. Present any specific overlap figure for the member's funds as a snapshot, not a guarantee.
+- **Decision (owner, 3 Dec 2026):** 60% overlap is the threshold for closer scrutiny. 30-40% overlap between same-category funds is fine.
+- **Verify before quoting:** None.
+- **Status:** current
 - **Evidence:** 6 email replies, latest 2026-11; Amee KB02, D01 (agrees on 30-35%; the 60% boundary remains unverified in Amee and appears in a single email)
 - **History:** Amee's D01 records 30-35% as acceptable and 60% as a reviewer-supplied threshold that is not verified as universal. Only one email reply states the 60% figure.
 
@@ -98,8 +99,9 @@ Prime plans split each category across complementary funds and hold retained exi
 - **Customers also ask:** "Is there a limit on single-fund concentration?"; "Why no fresh money in a fund that is near the limit?"; "What is the maximum a single fund can hold?"
 - **Keywords:** concentration limit, single fund cap, 22.5%, 20% threshold, max exposure one fund, near concentration, high exposure, trim fund
 - **Answer:** For portfolios in the typical mid-size band the plan does not allow one fund above about 22.5% of the core portfolio; larger positions are brought down over time and funds near the limit are held with no fresh money, so fresh investments go to other funds. The limit depends on portfolio size and looks at both percentage and absolute amount. Per Amee's advisory table (25 Nov 2026), the cap by core portfolio size is: below Rs 1 lakh, Rs 25,000 in one fund; Rs 1-2 lakh, Rs 50,000; Rs 2 lakh to Rs 2 crore, 22.5% or Rs 20 lakh, whichever is lower; Rs 2-10 crore, 10%; above Rs 10 crore, 5% or Rs 1 crore, whichever is lower. Read the actual target from the matched plan, and do not present the cap as a SEBI rule or a guarantee. In the plan data, a fund above the cap carries CONCENTRATION_RISK with a lower target; NEAR_CONCENTRATION_RISK alone is not a sell instruction.
-- **Verify before quoting:** Portfolio-size band and the target in the matched plan; the band table is process guidance, not a code audit
-- **Status:** needs-owner-decision
+- **Decision (owner, 3 Dec 2026):** The single-fund cap follows the size-band table: below Rs 1 lakh, Rs 25,000; Rs 1-2 lakh, Rs 50,000; Rs 2 lakh to Rs 2 crore, the lower of 22.5% or Rs 20 lakh; Rs 2-10 crore, 10%; above Rs 10 crore, the lower of 5% or Rs 1 crore.
+- **Verify before quoting:** Portfolio-size band and the target in the matched plan.
+- **Status:** current
 - **Evidence:** 7 email replies, latest 2026-11; Amee KB25 (extended by emails; agrees with 22.5%)
 - **History:** Conflict: most replies (2026-11) say about 22.5%, one reply (2026-11) says about 20% is the threshold, and one says roughly 22%. The 22.5% majority is kept and agrees with Amee KB25; the 20% reply is a lone outlier. Amee notes the playbook's 15%/20% thresholds are a separate founder framing, not the plan rule.
 
@@ -173,5 +175,5 @@ Prime plans split each category across complementary funds and hold retained exi
 - **Evidence:** 6 email replies, latest 2026-11; Amee KB02, KB16 (extended)
 
 ## Open questions for the owner
-- FC-05: Overlap threshold wording. One reply says about 60% or more warrants scrutiny; Amee marks the 60% boundary unverified. Confirm whether to quote any threshold.
-- FC-10: Single-fund cap. Most replies say 22.5%; one says about 20%. 22.5% kept (agrees with Amee KB25); confirm and confirm the size-band table can be quoted.
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

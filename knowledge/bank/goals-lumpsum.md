@@ -145,4 +145,5 @@ Elite Prime is a long-term wealth-creation service for mutual funds. It is not g
 - **History:** None
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

@@ -64,4 +64,5 @@ Prime is strictly individual: one PAN, one portfolio, one risk assessment, one p
 - **Evidence:** 2 email replies, latest 2026-11; Amee not covered
 
 ## Open questions for the owner
-None
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

@@ -82,8 +82,9 @@ Prime builds the plan only around funds in the core portfolio. Funds earmarked f
 - **Customers also ask:** "When will my new plan be ready?"; "Will the plan come within 24 hours?"; "How soon is the plan recreated after I change preferences?"
 - **Keywords:** turnaround, how long, 24 hours, 48 hours, revised plan, priority, new plan, wait time, recreated plan
 - **Answer:** Replies in 2026-11 gave two different timelines: the team prepares the plan 'within 24 hours on priority' (two replies, one for an exclusion request, one for a gold-preference change) and 'within about 48 hours' of the updated questionnaire (two replies, plus the emergency-fund preference replies in debt-emergency). No reply says which applies when. Until the owner confirms, use the majority wording ('within about 48 hours') and avoid promising 24 hours.
+- **Decision (owner, 3 Dec 2026):** Say 'within about 48 hours'. Use 24 hours only where we clearly failed to deliver a plan the member should already have received.
 - **Verify before quoting:** Current turnaround for revised plans.
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 4 email replies, latest 2026-11; Amee none (not covered)
 
 ## EX-10 · Does a reset or an exclusion change my percentage weights?
@@ -95,4 +96,5 @@ Prime builds the plan only around funds in the core portfolio. Funds earmarked f
 - **Evidence:** 2 email replies, latest 2026-11; Amee KB15 (agrees)
 
 ## Open questions for the owner
-- EX-09: revised-plan turnaround is quoted as both 24 hours and about 48 hours in 2026-11 replies; confirm which to promise.
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

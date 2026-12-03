@@ -154,4 +154,5 @@ Prime chooses funds from top-ranked schemes in each category on consistency, ris
 - **Evidence:** 2 email replies, latest 2026-11; Amee not covered
 
 ## Open questions for the owner
-None. (Gaps: no email or Amee answer was found for Q30, whether an aggressive hybrid can replace the debt allocation, or Q33, Gold FoF vs Gold ETF.)
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.

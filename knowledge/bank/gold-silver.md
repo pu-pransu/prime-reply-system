@@ -65,8 +65,9 @@ When the plan allocates to gold, the recommended gold fund-of-funds have been cl
 - **Customers also ask:** "Does the 10% gold target mean I must reduce my existing gold?"; "Should I increase gold or add a separate silver fund?"; "What should total gold including ETFs be?"
 - **Keywords:** gold percentage, 10%, 10-15%, 5-10%, gold allocation, overall portfolio, external gold, trim gold
 - **Answer:** Replies give different guide figures: about 10% to 15% of the overall investment portfolio (also Amee's reviewer guidance), roughly 10% including an ETF, no more than 10% including ETFs, 5-10%, and gold typically 10-12% of the target allocation. Until the owner decides, use the member's plan allocation and do not quote a range unprompted. The gold percentage in the Ideal SIP Plan is a share of fresh monthly contributions, not an instruction to cut an existing gold holding down to that level; if the member has an active gold SIP, they update it in Active SIPs so the SIP plan adjusts. Follow the allocation in the plan; there is no need to increase gold or silver or add a separate silver fund because of outside suggestions, and starting SIPs matters more than tweaking gold. Examples seen in plans (about 6 to 10% gold) are plan-specific, not a rule.
+- **Decision (owner, 3 Dec 2026):** Do not quote a gold range; use the member's own plan allocation.
 - **Verify before quoting:** The plan's own gold percentage; the owner's final guidance range and denominator.
-- **Status:** needs-owner-decision
+- **Status:** current
 - **Evidence:** 6 email replies, latest 2026-11; Amee KB04 (agrees partly, conflict)
 - **History:** None
 
@@ -143,4 +144,5 @@ When the plan allocates to gold, the recommended gold fund-of-funds have been cl
 - **History:** None
 
 ## Open questions for the owner
-- GS-06: replies give different gold guide figures (10-15% of overall portfolio; about 10% including ETFs; no more than 10%; 5-10%; 10-12% of target). Owner to set one range and denominator (Amee D07 also pending).
+
+Owner decisions recorded on 3 Dec 2026 are in each entry\'s **Decision** line.
