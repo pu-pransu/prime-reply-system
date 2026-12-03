@@ -26,16 +26,14 @@ A person reviews and sends every reply, and approves every knowledge change.
 agents/           five helper agents (the orchestrator is the skill)
 skills/           draft-prime-reply, the one entry point
 knowledge/        approved guidance only; INDEX.md maps topics to files
-  rules/          for every agent
-  plan-logic/     Plan agent
-  execution/      Coach agent
-  product/        User Context agent (facts with verified dates)
-  app-screens/    User Context agent (not written yet)
-  voice/          Writer agent: style guide, approved examples
+  bank/           the single source of customer answers: one file per topic, index.json for search, voice.md for style
+  rules/          operating rules for every agent (incl. plan reconciliation, implementation checks)
+  app-screens/    what the app shows (not written yet)
   data/           how to read Customer 360 (Plan and Coach)
 review/           gates, flags and test cases for the Review agent
-learning/         open decisions, topic coverage, casebook, candidates
+learning/         open decisions, topic coverage, casebook, candidates; legacy/ = pre-December knowledge files (archived, never quoted)
 packet/           the case packet passed between agents
+tools/            mbox_to_pairs.py (private Gmail export to anonymised pairs), build_index.py, pii_scan.py
 ```
 
 Every knowledge file starts with a header: id, status, source, owner, last verified date, and which agents use it.

@@ -19,7 +19,7 @@ From the orchestrator: the current email thread and any earlier threads from the
 
 - `knowledge/INDEX.md` first, then only the matching files in:
 - `knowledge/rules/understand-the-request.md`
-- `knowledge/product/` (product facts; respect each file's verified date)
+- `knowledge/bank/` membership, support-call, family-accounts, account-ops and app-sync entries (respect each entry's "Verify before quoting" line)
 - `knowledge/app-screens/` (what each app screen shows)
 - `review/flags.md` (topics restricted from reuse)
 

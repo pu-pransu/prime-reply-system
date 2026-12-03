@@ -17,7 +17,7 @@ The plan brief, the matched USER_ID and the question map.
 ## You read
 
 - Customer 360 Holdings for that USER_ID (via the FILE_LINK from Mapping), SIP_ENTITIES, FETCH_DATE, and Funds.
-- `knowledge/INDEX.md`, then the matching `knowledge/execution/` files.
+- `knowledge/INDEX.md`, then the matching entries in `knowledge/bank/` (search `knowledge/bank/index.json`), and `knowledge/rules/implementation-checks.md`.
 
 ## You return: the coach brief
 

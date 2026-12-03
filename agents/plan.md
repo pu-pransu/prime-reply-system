@@ -17,8 +17,8 @@ From the orchestrator: the investor's identifiers from the thread (email, phone 
 ## You read
 
 - Customer 360 through Google Drive / Sheets, following `knowledge/data/customer360-data.md` exactly: Mapping, then the FILE_LINK on that row, then the Allocation, Strategy and Preferences tabs for that USER_ID; Funds and ISIN's in the common file. Check Meta B1 for freshness.
-- `knowledge/data/json-review.md` and `knowledge/plan-logic/read-and-reconcile-the-plan.md`
-- `knowledge/INDEX.md`, then the matching `knowledge/plan-logic/` files.
+- `knowledge/data/json-review.md` and `knowledge/rules/read-and-reconcile-the-plan.md`
+- `knowledge/INDEX.md`, then the matching entries in `knowledge/bank/` (search `knowledge/bank/index.json`).
 
 ## You return: the plan brief
 

@@ -1,7 +1,7 @@
 ---
 id: PROPOSAL-2026-11-30-01
 title: "What happens to compounding when a SIP is stopped?"
-status: candidate, needs Pransu or Prateek approval before moving to knowledge/execution/
+status: candidate, needs Pransu or Prateek approval before moving to knowledge/bank/sell-switch-tax.md
 source: earlier human draft for a Prime reply (30 Nov 2026), compared against the new system's draft
 used_by: "coach, writer"
 ---
