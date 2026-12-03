@@ -2,7 +2,7 @@
 id: gold-silver
 title: Gold, silver and gold parking
 summary: Why gold shows as an arbitrage parking fund, how existing gold SIPs and ETFs fit, how much gold and silver the plan holds, and when parked money moves.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [gold, silver, gold parking, UTI Arbitrage, arbitrage fund, gold fund of funds, gold FoF, gold ETF, Gold BeES, SGB, physical gold, jewellery, gold SIP, silver fund, gold and silver preference, reset strategy, multi-asset fund, commodity, SIP restricted, fresh investment not allowed, parked, global fund, Nasdaq]
 email_pairs: 65
 months: "2026-10..2026-12"

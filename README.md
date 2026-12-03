@@ -30,7 +30,7 @@ skills/           draft-prime-reply, the one entry point
 knowledge/        approved guidance only; INDEX.md maps topics to files
   bank/           the single source of customer answers: one file per topic, index.json for search, voice.md for style
   rules/          operating rules for every agent (incl. plan reconciliation, implementation checks)
-  app-screens/    what the app shows (not written yet)
+  app-screens/    what the app shows (3 screens so far)
   data/           how to read Customer 360 (Advisory)
 review/           gates, flags and test cases for the Review agent
 learning/         open decisions, topic coverage, casebook, candidates; legacy/ = pre-December knowledge files (archived, never quoted)
@@ -55,7 +55,7 @@ Update the plugin whenever `main` changes, so everyone runs the same version.
 ## Known gaps in 0.1
 
 - **Knowledge:** about 28 of 62 customer topics have no answer; 12 owner decisions are open (`learning/open-decisions.md`, `learning/topic-coverage.md`).
-- **App screens:** `knowledge/app-screens/` is empty.
+- **App screens:** `knowledge/app-screens/` covers 3 screens; refresh, reset strategy and Invest tab are still missing.
 - **Test cases:** still one file; to be split into one file per test email with expected facts.
 - **Tool limits:** App, Writer, Reviewer and Learning are limited to reading plugin files. Advisory is not yet pinned to specific Google tools; pin it once connector tool names are confirmed.
 - Links inside copied files may still point to the old repo's paths.

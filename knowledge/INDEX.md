@@ -42,7 +42,7 @@ Only content in `knowledge/` may be used in customer replies. Anything in `learn
 
 ## App screens (App agent)
 
-Not written yet: built from app screenshots. See `knowledge/app-screens/README.md`. Until then, use `knowledge/bank/app-sync.md`.
+Three screens written (allocation plan, SIP plan and funds, lumpsum tool). See `knowledge/app-screens/README.md`. For screens not covered, use `knowledge/bank/app-sync.md`.
 
 ## Gaps
 

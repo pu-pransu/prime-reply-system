@@ -2,7 +2,7 @@
 id: arbitrage-parking
 title: Arbitrage funds as gold and global parking
 summary: Answers why UTI Arbitrage and Baroda BNP Paribas Arbitrage appear as gold or global parking, what they do and do not provide, whether they can be replaced, and what to expect when parked money moves.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [arbitrage, arbitrage fund, gold parking, global parking, UTI Arbitrage, Baroda BNP Paribas Arbitrage, parking fund, earmarked, temporary, gold funds closed, gold funds not accepting, no gold exposure, replace arbitrage, Invesco arbitrage, expense ratio, low returns, STCG, exit load, emergency fund, two arbitrage funds, Edelweiss arbitrage, Tata arbitrage]
 email_pairs: 68
 months: "2026-10..2026-12"

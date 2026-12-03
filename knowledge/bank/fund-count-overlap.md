@@ -2,7 +2,7 @@
 id: fund-count-overlap
 title: Fund count, same-category funds and overlap
 summary: Answers why plans hold many funds or two funds per category, whether the count or overlap can be limited, single-fund concentration, and fee questions.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [fund count, number of funds, too many funds, ideal number of funds, two funds same category, overlap, overlap percentage, overlap calculator, consolidate funds, fewer funds, one fund per category, max funds, 5-6 funds, concentration, 22.5%, single fund limit, manager risk, expense ratio, Allocation Plan vs SIP Plan, no fresh SIP]
 email_pairs: 140
 months: "2026-01..2026-12"

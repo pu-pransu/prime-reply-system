@@ -2,7 +2,7 @@
 id: plan-status
 title: Plan status, resets and reviews
 summary: How plans are delivered, reset, reviewed and updated, and what to do after executing or deviating from a plan.
-agents: [plan, coach, user-context, writer]
+agents: [advisory, app, writer]
 keywords: [plan, allocation plan, ideal SIP plan, reset strategy, reset, review, six months, quarterly, revised plan, 48 hours, questionnaire, refetch portfolio, already executed, deviated, sell later, Prime Insights, plan not showing, withdrawal strategy, phases, two plans]
 email_pairs: 120
 months: "2026-01..2026-12"

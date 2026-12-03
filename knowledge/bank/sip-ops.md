@@ -2,7 +2,7 @@
 id: sip-ops
 title: SIP operations and mandates
 summary: How the Ideal SIP Plan total works, changing SIP amounts and mandates, minimums, payment modes, SWP/STP and order problems.
-agents: [coach, plan, user-context, writer]
+agents: [advisory, app, writer]
 keywords: [SIP, Ideal SIP Plan, SIP budget, monthly amount, step-up, minimum SIP, 1 lakh default, eNACH, UPI autopay, mandate, Manage SIP, SWP, STP, daily SIP, weekly SIP, OTP, lumpsum rejected, arbitrage parking, grandfathered, Direct Growth, 5000 minimum]
 email_pairs: 80
 months: "2026-02..2026-12"

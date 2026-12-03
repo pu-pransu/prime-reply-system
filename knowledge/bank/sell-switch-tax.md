@@ -2,7 +2,7 @@
 id: sell-switch-tax
 title: Selling, switching and tax on Allocation Plan moves
 summary: How the Allocation Plan sells, switches and reduces funds, how tax, exit load and ELSS lock-in are handled, and how to execute and see the tax impact.
-agents: [coach, writer]
+agents: [advisory, writer]
 keywords: [tax, STCG, LTCG, capital gains, exit load, tax impact, sell, redeem, redemption, switch, SWP, STP, three months, instalments, concentration, partial reduction, on hold, sell later, ELSS, lock-in, 1.25 lakh exemption, tax harvesting, tax summary, regular to direct, arbitrage tax, compounding, loss, break even, demat, SOA, KFinKart, refetch, sale proceeds]
 email_pairs: 97
 months: "2026-02..2026-12"

@@ -2,7 +2,7 @@
 id: app-sync
 title: App screens, portfolio sync and Active SIPs
 summary: How the PowerUp app shows holdings, SIPs and plans, how to refetch and correct data, known bugs and what the app does not cover.
-agents: [user-context, coach, writer]
+agents: [app, advisory, writer]
 keywords: [Active SIPs, Active Funds, refetch portfolio, refresh portfolio, MF Central, sync, not showing, wrong SIP, Start SIP, fix portfolio banner, Prime Insights, GIFT City, ETF, external SIP, Zerodha Coin, bug, net worth, PPF, overlap calculator, market cap]
 email_pairs: 84
 months: "2026-02..2026-12"

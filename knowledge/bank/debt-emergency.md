@@ -2,7 +2,7 @@
 id: debt-emergency
 title: Emergency fund, debt and arbitrage parking
 summary: How much emergency fund to keep alongside Prime, where to hold it, and why the plan may have no debt fund.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [emergency fund, emergency corpus, 12 months, liquid fund, arbitrage fund, FD, debt fund, no debt, dry powder, parking, equity savings, cushion, reserve, tax on arbitrage, SWP, rainy day, job loss, overnight fund]
 email_pairs: 36
 months: "2026-10..2026-12"
