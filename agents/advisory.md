@@ -44,7 +44,7 @@ From the orchestrator: the investor's identifiers from the thread and the questi
 - **Arbitrage substitute:** keep the designated fund; the approved alternative only when the platform minimum blocks it (KB AP-04).
 - **Tax:** a general caution by default. Give fund or category figures only when the investor asks for them, or when the number changes what they should do.
 - **Plan changed after a refresh:** answer from the latest plan. If the investor asks why the final goal differs between two plans, compare their preferences and questionnaire. If both are unchanged, raise a red flag for a human.
-- **Hard limits:** the owner decisions in the knowledge bank. No return or alpha figures, no promised call, "periodic review" (six months only if asked), never "quarterly".
+- **Hard limits:** the owner decisions in the knowledge bank. No return or alpha figures, no promised call. Reviews: "periodically" or "quarterly", both fine (owner, 3 Dec 2026); six months only if asked.
 
 ## Red flag: stop and return the flag, do not guess
 

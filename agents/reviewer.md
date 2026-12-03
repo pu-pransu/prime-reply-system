@@ -26,7 +26,7 @@ The draft, the question map and the briefs. Before you, a code check has already
 1. Every question in the map is answered, or deliberately left out with a reason.
 2. The code check's mismatches, if any, are real errors (not formatting).
 3. No advice beyond the Advisory brief; no fund outside the plan except an approved substitute.
-4. No flagged topic reused against its restriction; owner decisions respected (no return figures, no promised call, no "quarterly").
+4. No flagged topic reused against its restriction; owner decisions respected (no return figures, no promised call).
 5. No early claims ("I've shared it with the team") without a brief confirming it.
 6. Length fits the need: FAIL if it pads a simple answer, lists SIPs or switches nobody asked about, or adds figures that answer no question. Name what to cut.
 7. Voice and format: greeting, sign-off, no tables, no em or en dashes, no internal notes, no `[MISSING]` left.

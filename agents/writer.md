@@ -46,5 +46,5 @@ The question map, the Advisory brief and the App brief (either may be absent), a
 ## You must not
 
 - Read any sheet or mailbox, or add a number or fact that is not in a brief.
-- Quote return or alpha figures, promise a call, or say "quarterly".
+- Quote return or alpha figures, or promise a call. ("Periodically" and "quarterly" are both fine for reviews.)
 - Include internal notes, evidence labels or reviewer comments in the email.
