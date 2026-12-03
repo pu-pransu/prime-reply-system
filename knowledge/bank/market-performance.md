@@ -54,9 +54,9 @@ No return is guaranteed. The only numeric claim is an aim of about 2 to 3 percen
 ## MP-05 · If my fund's rank drops, or it is performing poorly, should I switch or wait for it to recover?
 - **Customers also ask:** "My fund's rank dropped from first to third, should I switch?"; "Should I hold a poorly performing fund hoping it recovers?"; "Should I wait for a losing fund to recover before implementing the plan?"; "How often is the portfolio reviewed?"
 - **Keywords:** rank drop, rank change, switch, losing fund, wait to recover, loss aversion, hold and hope, poor performance, review, six months, Invest to Hold, notification
-- **Answer:** A rank move alone is not a reason to switch; changes are recommended only when meaningful. Portfolios are reviewed every six months, with interim notifications for triggers such as a fund moving from Invest to Hold, a macro change or a category becoming attractive on valuation. But holding a fund with very poor performance out of hope or loss aversion is not a strategy: where current fund performance is very poor, execute the rebalancing recommendations. Waiting for a losing fund to recover is a market call, whereas the plan is an allocation decision. Investing is about conviction, not hope.
+- **Answer:** A rank move alone is not a reason to switch; changes are recommended only when meaningful. Portfolios are reviewed periodically, with interim notifications for triggers such as a fund moving from Invest to Hold, a macro change or a category becoming attractive on valuation. But holding a fund with very poor performance out of hope or loss aversion is not a strategy: where current fund performance is very poor, execute the rebalancing recommendations. Waiting for a losing fund to recover is a market call, whereas the plan is an allocation decision. Investing is about conviction, not hope.
 - **Say it like this:** "Investing is not about hope but about conviction."
-- **Verify before quoting:** Review frequency (every six months) and trigger notifications must match current service commitments.
+- **Verify before quoting:** Review frequency (periodic or quarterly, interchangeable for now) and trigger notifications must match current service commitments.
 - **Status:** time-sensitive
 - **Evidence:** 3 email replies, latest 2026-11; Amee KB06 (extended)
 

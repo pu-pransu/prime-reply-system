@@ -145,7 +145,7 @@ The Allocation Plan acts on money already invested; the Ideal SIP Plan directs f
 - **Customers also ask:** "Why no fresh small cap in my SIP plan?"; "Why more small cap than mid cap?"; "Can I choose my own category split?"; "Why does the SIP plan skip a category I already hold heavily?"
 - **Keywords:** SIP skew, small cap, mid cap, underweight, split changes, six month review, projections, category already held, own split
 - **Answer:** The Ideal SIP Plan skews fresh money towards categories where current holdings are underweight versus target, and skips categories where meaningful exposure already exists (for example flexi-cap) until targets are reached; the SIP percentages apply to monthly contributions, not the whole portfolio. A small category can therefore take a large share of SIPs. The skew builds small-cap exposure gradually when mid-cap is already high; it is not a claim that small cap is less risky. Flexi-cap funds can add mid and small exposure beyond their label. The plan is not meant to run unchanged for years: it is reviewed every six months and the SIP split is revisited as the portfolio nears target, so long projections on today's split are not advised.
-- **Verify before quoting:** Review frequency (every six months) is the figure in recent replies
+- **Verify before quoting:** Review frequency: say periodic or quarterly (interchangeable for now)
 - **Status:** time-sensitive
 - **Evidence:** 5 email replies, latest 2026-11; Amee not covered
 

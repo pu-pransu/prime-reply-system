@@ -148,7 +148,7 @@ Elite Prime is the app-led, expert-built asset-allocation tier above Elite; Infi
 ## MB-16 · How often is the plan reviewed, and will rebalancing continue?
 - **Customers also ask:** "Is the review quarterly or six-monthly?"; "Will I keep getting Rebalancing Plans?"; "Is the portfolio monitored continuously?"
 - **Keywords:** review frequency, six months, 6 months, quarterly, rebalancing, review, reevaluated, allocation plan priority
-- **Answer:** The portfolio is reviewed periodically (every six months, if the member asks how often), with changes recommended when required and when the member's circumstances change. Rebalancing Plans continue to arrive, but the Prime Allocation Plan should be prioritised over the Rebalancing Plan because it considers the overall portfolio.
+- **Answer:** The portfolio is reviewed periodically (quarterly and periodic are interchangeable for now), with changes recommended when required and when the member's circumstances change. Rebalancing Plans continue to arrive, but the Prime Allocation Plan should be prioritised over the Rebalancing Plan because it considers the overall portfolio.
 - **Decision (owner, 3 Dec 2026):** Say periodically, or quarterly; the two are interchangeable for now and not a hard rule (revised later on 3 Dec 2026). Six months was the earlier answer when asked how often.
 - **Verify before quoting:** None.
 - **Status:** current

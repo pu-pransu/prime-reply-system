@@ -3735,7 +3735,7 @@
     "monitor funds"
    ],
    "status": "time-sensitive",
-   "verify": "Review cadence wording (at least every six months)",
+   "verify": "Review cadence wording (periodic or quarterly; interchangeable for now)",
    "evidence": "6 email replies, latest 2026-11; Amee KB02, KB16 (extended)",
    "changed": false,
    "topic": "fund-count-overlap",
@@ -5273,7 +5273,7 @@
     "notification"
    ],
    "status": "time-sensitive",
-   "verify": "Review frequency (every six months) and trigger notifications must match current service commitments.",
+   "verify": "Review frequency (periodic or quarterly, interchangeable for now) and trigger notifications must match current service commitments.",
    "evidence": "3 email replies, latest 2026-11; Amee KB06 (extended)",
    "changed": false,
    "topic": "market-performance",
@@ -7277,7 +7277,7 @@
     "own split"
    ],
    "status": "time-sensitive",
-   "verify": "Review frequency (every six months) is the figure in recent replies",
+   "verify": "Review frequency: say periodic or quarterly (interchangeable for now)",
    "evidence": "5 email replies, latest 2026-11; Amee not covered",
    "changed": false,
    "topic": "plans-differ",
