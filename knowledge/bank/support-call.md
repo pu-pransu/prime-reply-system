@@ -129,7 +129,7 @@ Prime support is email-only with Prateek and Arush as portfolio coaches; schedul
 ## SC-14 · Why should I trust PowerUp, and will rebalancing continue?
 - **Customers also ask:** "How do I know the plan is reliable?"; "Do I still get Rebalancing Plans?"
 - **Keywords:** trust, reliable, rebalancing continues, proactive review, process, fund selection criteria
-- **Answer:** Explain the process rather than making claims: plans are built on life stage, horizon, risk profile and current portfolio, and fund selection considers performance, consistency, managers, approach, overlap and risk. Guidance continues with proactive reviews (a full review every six months in this reply, see MB-16 for the open review-cadence question), and members keep receiving Rebalancing Plans but should prioritise the Prime Allocation Plan. Close with the long-term discipline line and email availability.
+- **Answer:** Explain the process rather than making claims: plans are built on life stage, horizon, risk profile and current portfolio, and fund selection considers performance, consistency, managers, approach, overlap and risk. Guidance continues with proactive reviews (a full periodic review, see MB-16 for the review-cadence question), and members keep receiving Rebalancing Plans but should prioritise the Prime Allocation Plan. Close with the long-term discipline line and email availability.
 - **Verify before quoting:** Review cadence (MB-16).
 - **Status:** current
 - **Evidence:** 1 email replies, latest 2026-11; Amee KB07 (agrees), KB06

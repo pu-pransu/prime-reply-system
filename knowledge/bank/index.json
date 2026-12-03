@@ -109,7 +109,8 @@
    "title": "Emergency fund, debt and arbitrage parking",
    "summary": "How much emergency fund to keep alongside Prime, where to hold it, and why the plan may have no debt fund.",
    "agents": [
-    "advisory",
+    "plan",
+    "coach",
     "writer"
    ],
    "keywords": [
@@ -1143,7 +1144,7 @@
    ],
    "status": "current",
    "verify": "None",
-   "evidence": "3 email replies, latest 2026-11; Amee none (not covered)",
+   "evidence": "4 email replies, latest 2026-12; Amee none (not covered)",
    "changed": false,
    "topic": "app-sync",
    "file": "knowledge/bank/app-sync.md",
@@ -1824,8 +1825,8 @@
     "exit load",
     "capital preservation"
    ],
-   "status": "current",
-   "verify": "Fund ranks in the app; exit loads.",
+   "status": "time-sensitive",
+   "verify": "Fund ranks and availability in the app; exit loads and redemption timelines.",
    "evidence": "9 email replies, latest 2026-12; Amee KB18 (extended)",
    "changed": true,
    "topic": "debt-emergency",
@@ -1851,7 +1852,7 @@
     "parking"
    ],
    "status": "time-sensitive",
-   "verify": "Current top-ranked funds in the app. Selection rule decided 3 Dec 2026: any top-3 ranked arbitrage fund (closes D06).",
+   "verify": "Current top-ranked funds in the app. Owner decision 3 Dec 2026: any of the top three ranked arbitrage funds (see DE-02).",
    "evidence": "6 email replies, latest 2026-11; Amee KB18, D06 (extended)",
    "changed": true,
    "topic": "debt-emergency",
@@ -2089,8 +2090,8 @@
    ],
    "status": "current",
    "verify": "How the exclusion is requested (email to the team) and the turnaround for the revised plan; see EX-09.",
-   "evidence": "17 email replies, latest 2026-11; Amee KB11 (extended)",
-   "changed": false,
+   "evidence": "19 email replies, latest 2026-12; Amee KB11 (extended)",
+   "changed": true,
    "topic": "exclusions-retain",
    "file": "knowledge/bank/exclusions-retain.md",
    "anchor": "knowledge/bank/exclusions-retain.md#ex-01"
@@ -3722,7 +3723,7 @@
     "monitor funds"
    ],
    "status": "time-sensitive",
-   "verify": "Review cadence wording (at least every six months)",
+   "verify": "Review cadence wording (periodic or quarterly; interchangeable for now)",
    "evidence": "6 email replies, latest 2026-11; Amee KB02, KB16 (extended)",
    "changed": false,
    "topic": "fund-count-overlap",
@@ -4686,8 +4687,8 @@
     "bug"
    ],
    "status": "time-sensitive",
-   "verify": "Whether the fix has shipped.",
-   "evidence": "2 email replies, latest 2026-11; Amee none (not covered)",
+   "verify": "Whether the fix has shipped; that the advisory team can take on a one-time plan, and its turnaround.",
+   "evidence": "3 email replies, latest 2026-12; Amee none (not covered)",
    "changed": true,
    "topic": "goals-lumpsum",
    "file": "knowledge/bank/goals-lumpsum.md",
@@ -5131,7 +5132,7 @@
     "Prime vs Elite"
    ],
    "status": "time-sensitive",
-   "verify": "Benchmark definition, measurement period and whether the aim is before or after advisory fees are not established (open decision D03). Review frequency (every six months) must match current service commitments.",
+   "verify": "Benchmark definition, measurement period and whether the aim is before or after advisory fees are not established (open decision D03). Review frequency: periodic or quarterly (interchangeable for now).",
    "evidence": "8 email replies, latest 2026-11; Amee KB06, D03 (extended)",
    "changed": true,
    "topic": "market-performance",
@@ -5260,7 +5261,7 @@
     "notification"
    ],
    "status": "time-sensitive",
-   "verify": "Review frequency (every six months) and trigger notifications must match current service commitments.",
+   "verify": "Review frequency (periodic or quarterly, interchangeable for now) and trigger notifications must match current service commitments.",
    "evidence": "3 email replies, latest 2026-11; Amee KB06 (extended)",
    "changed": false,
    "topic": "market-performance",
@@ -6947,7 +6948,7 @@
     "phased"
    ],
    "status": "current",
-   "verify": "Which order the owner wants quoted (see Open questions)",
+   "verify": "None",
    "evidence": "9 email replies, latest 2026-11; Amee KB01, KB05 (not covered on order; KB05 agrees on aligning SIPs via Active SIPs)",
    "changed": true,
    "topic": "plans-differ",
@@ -7264,7 +7265,7 @@
     "own split"
    ],
    "status": "time-sensitive",
-   "verify": "Review frequency (every six months) is the figure in recent replies",
+   "verify": "Review frequency: say periodic or quarterly (interchangeable for now)",
    "evidence": "5 email replies, latest 2026-11; Amee not covered",
    "changed": false,
    "topic": "plans-differ",

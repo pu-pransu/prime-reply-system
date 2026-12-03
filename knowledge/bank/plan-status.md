@@ -17,19 +17,19 @@ Plans live in the app (Prime Insights). Holdings refresh and Reset Strategy are 
 ## PS-01 · How often is my Prime plan reviewed?
 - **Customers also ask:** "How often is my allocation reviewed?"; "Will you tell me when something needs to change?"; "Is the review quarterly or six-monthly?"; "What ongoing support do I get after implementing the plan?"; "What if my circumstances or markets change before the next review?"
 - **Keywords:** review, reviewed, how often, every 6 months, six months, quarterly, half-yearly, monitoring, rebalance, alert, drift, ongoing support, reassessment
-- **Answer:** The portfolio is monitored on an ongoing basis and fully reviewed periodically. If the member asks how often, say every six months; otherwise just say periodically, and never say quarterly. The member is alerted if a change is needed and decides whether to act. A review does not mean more switches or more funds each time. An earlier review happens on request (for example a change in personal circumstances) or on significant drift or a sharp market move. The member can also trigger a reassessment with Reset Strategy at the bottom of the Allocation page.
-- **Decision (owner, 3 Dec 2026):** Answer: if the member asks how often, say the full portfolio review is every six months. Otherwise say the portfolio is reviewed periodically. Never say quarterly.
-- **Say it like this:** "We review your portfolio once every 6 months, and recommend changes in between only when they are meaningful."
+- **Answer:** The portfolio is monitored on an ongoing basis and fully reviewed periodically. Say the portfolio is reviewed periodically or quarterly; the two are interchangeable for now. The member is alerted if a change is needed and decides whether to act. A review does not mean more switches or more funds each time. An earlier review happens on request (for example a change in personal circumstances) or on significant drift or a sharp market move. The member can also trigger a reassessment with Reset Strategy at the bottom of the Allocation page.
+- **Decision (owner, 3 Dec 2026, revised later that day):** 'Periodic' and 'quarterly' can be used interchangeably for now (owner, later on 3 Dec 2026); it is not a hard rule. Earlier the same day: six months if asked, otherwise periodically, never quarterly.
+- **Say it like this:** "We review your portfolio periodically, and recommend changes in between only when they are meaningful."
 - **Verify before quoting:** None. Do not promise automatic rebalancing.
 - **Status:** current
 - **Evidence:** 28 email replies, latest 2026-12; Amee D04 (six-month review retained; extended)
-- **History:** Sep 2026: review on request, on significant drift, and once every 6 months. Nov-Dec 2026: seven replies say quarterly; the majority across Oct-Nov say six-monthly. Conflict kept open, see Open questions.
+- **History:** Sep 2026: review on request, on significant drift, and once every 6 months. Nov-Dec 2026: seven replies say quarterly; the majority across Oct-Nov say six-monthly. Resolved by the owner on 3 Dec 2026: periodic and quarterly are interchangeable for now.
 
 ## PS-02 · When does a recommendation change? Will a fund's rank change trigger a switch, and must I keep checking the plan?
 - **Customers also ask:** "Will my SIP plan change every time fund rankings change?"; "Can I keep my funds unchanged for 10+ years?"; "Will I need to change allocation often?"; "Why do recommendations seem to change every day?"; "Is the Allocation Plan a one-time exercise?"
 - **Keywords:** rank change, ranking, change often, 10 years, long term, unchanged, one-time, drift, concentration, tax, exit load, daily change, review
 - **Answer:** The plan is not rebuilt when a ranking moves. Changes are recommended only when meaningful after tax and exit load: material drift from target allocation, a holding becoming too large a share, a sustained change in a fund's performance or approach, prolonged underperformance, or changed personal circumstances. Plans are built for the long term but no portfolio should go 10 years unreviewed. The member does not need to track the portfolio; changes appear in the Allocation Plan section of the app and the team communicates them. If the plan seems to change daily, it is usually because the advisory team uploaded a revised plan, for example after exclusions the member requested.
-- **Say it like this:** "We review it once every 6 months, and recommend changes in between only when they are meaningful."
+- **Say it like this:** "We review it periodically, and recommend changes in between only when they are meaningful."
 - **Verify before quoting:** None
 - **Status:** current
 - **Evidence:** 16 email replies, latest 2026-11; Amee D04 (agrees)
@@ -188,7 +188,7 @@ Plans live in the app (Prime Insights). Holdings refresh and Reset Strategy are 
 - **Customers also ask:** "Will you consolidate my funds over time?"
 - **Keywords:** simplify, consolidate, combined holdings, too many funds
 - **Answer:** Combined holdings are looked at during the periodic review, and simplification is recommended where it benefits the member.
-- **Decision (owner, 3 Dec 2026):** Use 'periodic review'; say six months only if asked.
+- **Decision (owner, 3 Dec 2026, revised later that day):** 'Periodic' and 'quarterly' can be used interchangeably for now (owner, later on 3 Dec 2026); it is not a hard rule.
 - **Verify before quoting:** None.
 - **Status:** current
 - **Evidence:** 1 email replies, latest 2026-12; Amee none (not covered)
