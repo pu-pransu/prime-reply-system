@@ -169,8 +169,8 @@ Prime plans split each category across complementary funds and hold retained exi
 - **Customers also ask:** "Do I need to monitor every fund daily?"; "Is it too complex for a novice?"; "How often are portfolios reviewed?"
 - **Keywords:** hard to manage, tracking funds, too complex, novice investor, review frequency, six months, monitor funds
 - **Answer:** SIPs run automatically after a one-time setup, all funds and SIPs are visible in the app, and experts review the plan periodically, so the customer need not monitor each fund or replace funds when rankings move. Portfolios are reviewed at least every six months, and a review does not mean funds must be switched or more funds added. Moving to the ideal allocation is phased, considering holdings, taxes and practical implications.
-- **Say it like this:** "We review portfolios at least every six months and alert you if changes are needed."
-- **Verify before quoting:** Review cadence wording (at least every six months)
+- **Say it like this:** "We review portfolios periodically and alert you if changes are needed."
+- **Verify before quoting:** Review cadence wording (periodic or quarterly; interchangeable for now)
 - **Status:** time-sensitive
 - **Evidence:** 6 email replies, latest 2026-11; Amee KB02, KB16 (extended)
 

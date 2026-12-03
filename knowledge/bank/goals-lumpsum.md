@@ -120,11 +120,11 @@ Elite Prime is a long-term wealth-creation service for mutual funds. It is not g
 ## GO-12 · Lump Sum Invest suggestions clash with fund restrictions, or the lumpsum chatbot misbehaves
 - **Customers also ask:** "The lump-sum plan suggests a fund that is closed or below minimum"; "The chatbot does not remember its recommendation"
 - **Keywords:** lump sum restriction, minimum investment, fund closed, chatbot, lumpsum allocation, bug
-- **Answer:** The Lump Sum Investment Plan is not fully in sync with mutual fund transaction restrictions such as minimum amounts and whether a fund is open; a fix is on the roadmap. The Lumpsum Allocation chatbot lacked memory of its own recommendations and context and fixing it was in progress. Acknowledge honestly and do not invent a workaround or date.
-- **Verify before quoting:** Whether the fix has shipped.
+- **Answer:** The Lump Sum Investment Plan is not fully in sync with mutual fund transaction restrictions such as minimum amounts and whether a fund is open; a fix is on the roadmap. The Lumpsum Allocation chatbot lacked memory of its own recommendations and context and fixing it was in progress. Acknowledge honestly and do not invent a date for the fix. If the tool is giving a wrong result and the member wants to invest now, the advisory team can prepare a one-time, fund-by-fund lump sum plan instead (a 2026-12 reply offered this within 2 to 3 days).
+- **Verify before quoting:** Whether the fix has shipped; that the advisory team can take on a one-time plan, and its turnaround.
 - **Status:** time-sensitive
-- **Evidence:** 2 email replies, latest 2026-11; Amee none (not covered)
-- **History:** None
+- **Evidence:** 3 email replies, latest 2026-12; Amee none (not covered)
+- **History:** Until 2026-11: do not offer a workaround. A 2026-12 reply offered a one-time plan from the advisory team.
 
 ## GO-13 · I invested the wrong (for example double) amount; what do I do?
 - **Customers also ask:** "I put in twice the intended amount"
