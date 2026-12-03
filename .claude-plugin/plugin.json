@@ -1,6 +1,6 @@
 {
   "name": "prime-reply-system",
   "version": "0.1.0",
-  "description": "Drafts Elite Prime investor email replies in Prateek Jindal's voice with six specialised agents, a shared knowledge bank, review gates and a learning loop.",
+  "description": "Drafts Elite Prime investor email replies in Prateek Jindal's voice with an orchestrator and five specialised agents (Advisory, App, Writer, Reviewer, Learning), a shared knowledge bank and a weekly learning loop.",
   "author": { "name": "Pransu" }
 }

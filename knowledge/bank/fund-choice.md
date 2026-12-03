@@ -2,7 +2,7 @@
 id: fund-choice
 title: Fund choice, ranking and replacement
 summary: Answers how Prime picks and ranks funds, when it will not switch, whether funds can be swapped, and index vs active, sector funds and cost questions.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [fund selection, Power Rank, top ranked fund, switch fund, underperforming fund, replace a fund, On Track, In Form, Unrated, index fund vs active, large cap index, sectoral fund, thematic fund, satellite, expense ratio, BER TER, Coin, AUM, NFO, new fund, alpha, benchmark Nifty 500, SIF, missed gains]
 email_pairs: 80
 months: "2026-01..2026-12"

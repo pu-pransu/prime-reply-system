@@ -2,7 +2,7 @@
 id: exclusions-retain
 title: Exclusions, satellite holdings and what to retain
 summary: How to keep funds outside the Prime plan, bring satellite funds into the core, and what happens to holdings the plan does not touch.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [exclude funds, exclusion, earmarked, satellite, sectoral fund, retain, keep my funds, reset strategy, core portfolio, child education, another adviser, PMS, gold ETF, ESPP, individual stocks, outside core, do I have to sell, fund count, custom exclusion]
 email_pairs: 57
 months: "2026-10..2026-12"

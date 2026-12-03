@@ -16,9 +16,9 @@ Only content in `knowledge/` may be used in customer replies. Anything in `learn
 
 | Agent | Usual topics |
 | --- | --- |
-| Plan | plans-differ, fund-count-overlap, fund-choice, arbitrage-parking, gold-silver, global-gift, risk-profile, plan-status |
-| Coach | existing-sips, sip-ops, sell-switch-tax, debt-emergency, exclusions-retain, goals-lumpsum, app-sync |
-| User Context | membership, support-call, family-accounts, account-ops, app-sync, plan-status |
+| Orchestrator | membership, support-call, family-accounts, account-ops (to build the question map and spot red flags) |
+| Advisory | plans-differ, fund-count-overlap, fund-choice, arbitrage-parking, gold-silver, global-gift, risk-profile, plan-status, existing-sips, sip-ops, sell-switch-tax, debt-emergency, exclusions-retain, goals-lumpsum |
+| App | app-sync, sip-ops, account-ops, plus `knowledge/app-screens/` |
 | Writer | voice, plus the entries named in the briefs |
 
 ## Rules for every agent
@@ -30,19 +30,20 @@ Only content in `knowledge/` may be used in customer replies. Anything in `learn
 | Mail safety and concurrency | `knowledge/rules/mail-safety.md` |
 | Understand the request | `knowledge/rules/understand-the-request.md` |
 | Source authority and freshness | `knowledge/rules/source-authority.md` |
-| Read and reconcile the plan (Plan, Review) | `knowledge/rules/read-and-reconcile-the-plan.md` |
-| Implementation checks (Coach, Review) | `knowledge/rules/implementation-checks.md` |
+| Read and reconcile the plan (Advisory, Reviewer) | `knowledge/rules/read-and-reconcile-the-plan.md` |
+| Implementation checks (Advisory, Reviewer) | `knowledge/rules/implementation-checks.md` |
 
-## Data (Plan and Coach agents only)
+## Data (Advisory agent only)
 
 | Topic | File |
 | --- | --- |
 | Where Customer 360 lives and how to look up an investor | `knowledge/data/customer360-data.md` |
 | How to read and check the plan JSON | `knowledge/data/json-review.md` |
+| What every plan field means, plan status, actions, progress, lump sum plans, and where each shows in the app (Advisory reads this first) | `knowledge/data/plan-json-fields.md` |
 
-## App screens (User Context and Coach agents)
+## App screens (App agent)
 
-Not written yet (Coach agent workstream). See `knowledge/app-screens/README.md`. Until then, use `knowledge/bank/app-sync.md`.
+Three screens written (allocation plan, SIP plan and funds, lumpsum tool). See `knowledge/app-screens/README.md`. For screens not covered, use `knowledge/bank/app-sync.md`.
 
 ## Gaps
 

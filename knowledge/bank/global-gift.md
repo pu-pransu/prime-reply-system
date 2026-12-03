@@ -2,7 +2,7 @@
 id: global-gift
 title: Global investing and GIFT City (Nasdaq fund)
 summary: Answers customer questions on the global allocation, the Parag Parikh IFSC Nasdaq 100 FoF via GIFT City, the USD 500 minimum, global parking, onboarding through the Global Concierge, charges, tax and removing global.
-agents: [plan, coach, user-context, writer]
+agents: [advisory, app, writer]
 keywords: [global, Nasdaq, GIFT City, Parag Parikh, PPFAS, IFSC, USD 500, Global Concierge, Aslam, global parking, Baroda BNP Paribas Arbitrage, S&P 500, FoF, LRS, TCS, forex, international fund, US equity, Reset Strategy, Groww, Zerodha, SIP below minimum, NRI, ITR, onboarding]
 email_pairs: 118
 months: "2026-09..2026-12"

@@ -2,7 +2,7 @@
 id: market-performance
 title: Returns, market timing and performance expectations
 summary: What Prime promises (and does not) on returns, why not to time the market, and how to judge performance.
-agents: [writer, coach]
+agents: [writer, advisory]
 keywords: [returns, expected return, guarantee, alpha, 2 to 3 percent, benchmark, outperformance, market falling, wait for correction, timing the market, lumpsum, rebalancing delay, underperformed, rank drop, book profits, valuation, P/E, Nifty, blended benchmark, CAGR]
 email_pairs: 32
 months: "2026-07..2026-11"

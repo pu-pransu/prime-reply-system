@@ -2,7 +2,7 @@
 id: family-accounts
 title: Family accounts, spouses and minors
 summary: Answers whether Prime covers a spouse's or family's portfolio, minors, and how family members are added.
-agents: [plan, user-context, writer]
+agents: [advisory, app, writer]
 keywords: [family, spouse, wife, husband, joint, combined portfolio, family portfolio, minor, child, parents, PAN, family member, separate membership, gift]
 email_pairs: 16
 months: "2026-09..2026-11"

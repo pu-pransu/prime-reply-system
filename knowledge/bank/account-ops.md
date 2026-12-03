@@ -2,7 +2,7 @@
 id: account-ops
 title: Account operations: bank, nominee, name and holdings
 summary: Answers how to change bank or nominee details, fix names, deal with wrong holdings, NRI support, and what happens if PowerUp stops.
-agents: [user-context, writer]
+agents: [app, writer]
 keywords: [bank account, change bank, NRE, NRO, NRI, nominee, folio name, name correction, cancelled cheque, CAMS, KFintech, MF Central, wrong holding, shut down, SOA, account not found]
 email_pairs: 13
 months: "2026-10..2026-11"

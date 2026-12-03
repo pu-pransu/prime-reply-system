@@ -2,7 +2,7 @@
 id: membership
 title: Prime and Infinite membership, pricing and access
 summary: Answers what Elite Prime and Infinite are, what they cost, how to join, upgrade, cancel or get a refund, and what Prime does not do.
-agents: [plan, coach, user-context, writer]
+agents: [advisory, app, writer]
 keywords: [Elite Prime, Prime, Infinite, Elite, price, cost, fee, slab, refund, cancel, upgrade, waitlist, early access, access, Strategy, Find Your Strategy, SEBI, AI, NPS, goal planning, Power Age, Power Allocation, Amex]
 email_pairs: 89
 months: "2025-12..2026-11"

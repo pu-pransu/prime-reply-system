@@ -2,7 +2,7 @@
 id: goals-lumpsum
 title: Goals, lump sums, retirement and near-term money
 summary: How to invest fresh lump sums with Lump Sum Invest, what Prime does and does not do for goals, retirement income and near-term money, and related money-planning questions.
-agents: [coach, writer]
+agents: [advisory, writer]
 keywords: [lumpsum, lump sum, Lump Sum Invest, Lump Sum Advisor, bonus, extra money, fresh money, goal, goal-based, education, child education, marriage, wedding, retirement, SWP, withdrawal strategy, near-term, house purchase, home loan prepay, market timing, wait for dip, P/E, NRI, NPS, EPF, emergency fund]
 email_pairs: 65
 months: "2026-06..2026-12"

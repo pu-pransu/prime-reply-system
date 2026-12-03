@@ -2,7 +2,7 @@
 id: risk-profile
 title: Risk profile and strategy questionnaire
 summary: How the risk profile is determined, how to change it with Reset Strategy, what the risk groups mean and example mixes.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [risk profile, risk assessment, questionnaire, retake, reset strategy, conservative, balanced, aggressive, very aggressive, moderate, risk appetite, change strategy, redo assessment, risk meter, riskometer, low risk, high risk, gold preference, global preference, own allocation, small cap, mid cap, 48 hours]
 email_pairs: 52
 months: "2026-09..2026-11"

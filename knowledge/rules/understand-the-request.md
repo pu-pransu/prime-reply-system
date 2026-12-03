@@ -4,7 +4,7 @@ status: carried-over
 source: prateek-email-assistant@db909c1 guidance/operating-guide.md v0.8
 owner: TBD
 last_verified: 2026-11-19
-used_by: "orchestrator, user-context"
+used_by: "orchestrator"
 ---
 
 # Understand the request

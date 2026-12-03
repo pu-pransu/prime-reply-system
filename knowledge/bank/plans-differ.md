@@ -2,7 +2,7 @@
 id: plans-differ
 title: Allocation Plan vs Ideal SIP Plan vs Elite Rebalancing
 summary: How the Allocation Plan, Ideal SIP Plan, Lump Sum plan and Elite Rebalancing relate, which to follow and in what order.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [allocation plan, ideal SIP plan, SIP plan, rebalancing plan, elite rebalancing, prime allocation, different funds, percentages differ, which to follow, order of execution, lumpsum, lump sum invest, existing SIPs, switches, sell, buy, SWP, core portfolio, power allocation, in-form, off-track]
 email_pairs: 120
 months: "2026-03..2026-12"

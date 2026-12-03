@@ -2,7 +2,7 @@
 id: existing-sips
 title: Existing SIPs and the Ideal SIP Plan
 summary: What to do with running SIPs when the Ideal SIP Plan arrives: add or replace, stop or pause, units, gold and global SIPs.
-agents: [plan, coach, writer]
+agents: [advisory, writer]
 keywords: [existing SIPs, current SIPs, running SIPs, stop SIP, pause SIP, cancel SIP, replace SIPs, on top of, duplicate, Active SIPs, mandate, redeem, sell units, no fresh SIP, retain, gold SIP, ELSS SIP, another platform, align SIPs]
 email_pairs: 61
 months: "2026-10..2026-12"
