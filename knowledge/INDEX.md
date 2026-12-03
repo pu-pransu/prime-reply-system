@@ -5,6 +5,10 @@ Read this file first. Open only the files whose topics match the email. Paths ar
 Only approved or carried-over guidance lives in `knowledge/`. Anything in `learning/` is a candidate and must never be quoted to a customer.
 
 
+## Master knowledge bank (start here)
+
+`knowledge/bank/` holds one file per customer topic, built on 3 Dec 2026 from 886 sent replies (Dec 2025 – Dec 2026) merged with the files below. Search `knowledge/bank/index.json` (keywords and question variants), then open only the matching entries. Where a bank entry and an older file below disagree, the bank entry wins. See `knowledge/bank/README.md` for the topic list and the items waiting on an owner decision.
+
 ## Rules for every agent
 
 | ID | Topic | File |

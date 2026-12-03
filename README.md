@@ -26,6 +26,7 @@ A person reviews and sends every reply, and approves every knowledge change.
 agents/           five helper agents (the orchestrator is the skill)
 skills/           draft-prime-reply, the one entry point
 knowledge/        approved guidance only; INDEX.md maps topics to files
+  bank/           master Q&A bank, one file per topic, plus index.json for search
   rules/          for every agent
   plan-logic/     Plan agent
   execution/      Coach agent
@@ -36,6 +37,7 @@ knowledge/        approved guidance only; INDEX.md maps topics to files
 review/           gates, flags and test cases for the Review agent
 learning/         open decisions, topic coverage, casebook, candidates
 packet/           the case packet passed between agents
+tools/            mbox_to_pairs.py (private Gmail export to anonymised pairs), build_index.py, pii_scan.py
 ```
 
 Every knowledge file starts with a header: id, status, source, owner, last verified date, and which agents use it.
