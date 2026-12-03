@@ -86,7 +86,7 @@ In Prime plans an arbitrage fund can hold money earmarked for gold (UTI Arbitrag
 - **Customers also ask:** "Is the arbitrage fund investment temporary or long term?"; "Where do I put gold money while gold funds are closed?"; "What if gold funds stay closed?"
 - **Keywords:** temporary, how long, gold funds reopen, review, quarterly review, no date, until gold reopens
 - **Answer:** Yes, it is temporary parking until gold funds reopen for fresh investment. There is no confirmed date and no automatic switch; the member is alerted when money can move. While gold funds are closed, the gold-earmarked amount accumulates in the arbitrage fund and is moved when they reopen. The parking is looked at as part of the periodic portfolio review. If the member would rather buy a gold ETF themselves, they should select No for gold through mutual funds in Reset Strategy so money is not set aside twice.
-- **Decision (owner, 3 Dec 2026):** Use 'periodic review'; say six months only if asked.
+- **Decision (owner, 3 Dec 2026, revised later that day):** 'Periodic' and 'quarterly' can be used interchangeably for now (owner, later on 3 Dec 2026); it is not a hard rule.
 - **Verify before quoting:** Whether gold funds have reopened.
 - **Status:** time-sensitive
 - **Evidence:** 6 email replies, latest 2026-12; Amee KB03 (agrees: future alert, no fixed date)
