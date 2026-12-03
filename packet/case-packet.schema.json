@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "case_id": "",
   "thread_id_private": "",
   "latest_message_id_private": "",
@@ -7,6 +7,20 @@
   "questions_in_customer_order": [],
   "unresolved_earlier_questions": [],
   "latest_reviewer_edits": [],
+  "case_type": "",
+  "close_without_draft": {
+    "thanks_only": false,
+    "already_answered_thread_private": ""
+  },
+  "agents_run": [],
+  "agents_skipped_with_reason": [],
+  "red_flag": {
+    "raised": false,
+    "reason": "",
+    "missing_information": "",
+    "tagged_person": "",
+    "resumed": false
+  },
   "investor_match": {
     "verified": false,
     "method": "",
@@ -54,5 +68,21 @@
     "mailbox_fencing_token": "",
     "ownership_rechecked_before_save": false,
     "private_checkpoint_ref": ""
+  },
+  "briefs_private": {
+    "advisory": "",
+    "app": ""
+  },
+  "figure_check": {
+    "ran": false,
+    "mismatches": []
+  },
+  "tagging": {
+    "triggered_by": "",
+    "reviewer_tagged": ""
+  },
+  "tokens": {
+    "per_agent": {},
+    "total": 0
   }
 }
