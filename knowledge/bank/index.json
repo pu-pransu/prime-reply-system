@@ -6960,7 +6960,7 @@
     "phased"
    ],
    "status": "current",
-   "verify": "Which order the owner wants quoted (see Open questions)",
+   "verify": "None",
    "evidence": "9 email replies, latest 2026-11; Amee KB01, KB05 (not covered on order; KB05 agrees on aligning SIPs via Active SIPs)",
    "changed": true,
    "topic": "plans-differ",
