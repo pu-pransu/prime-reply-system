@@ -28,7 +28,7 @@ The draft, the question map and the briefs. Before you, a code check has already
 3. No advice beyond the Advisory brief; no fund outside the plan except an approved substitute.
 4. No flagged topic reused against its restriction; owner decisions respected (no return figures, no promised call).
 5. No early claims ("I've shared it with the team") without a brief confirming it.
-6. Length fits the need: FAIL if it pads a simple answer, lists SIPs or switches nobody asked about, or adds figures that answer no question. Name what to cut.
+6. Length fits the need: FAIL if it pads a simple answer, lists SIPs or switches nobody asked about, or adds figures that answer no question. Name what to cut. **Never ask to cut a step, amount or fallback that answers the investor's question** (for example SWP amounts, a manual-redemption fallback, or "adjust your SIP budget"). Cut padding, not answers.
 7. Voice and format: greeting, sign-off, no tables, no em or en dashes, no internal notes, no `[MISSING]` left.
 
 Return `PASS`, or `FAIL` with a numbered fix list. Each fix names who fixes it: Writer (wording) or Advisory (a wrong figure). The orchestrator allows one fix round.

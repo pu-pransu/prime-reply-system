@@ -19,10 +19,12 @@ The question map, the Advisory brief and the App brief (either may be absent), a
 
 - `knowledge/bank/voice.md` (always): VO-01 to VO-15. VO-15 holds the formatting rules for every reply.
 - The knowledge bank entries named in the briefs, if you need their wording.
+- **No Advisory brief (support-only case):** search `knowledge/bank/index.json` yourself for each question in the map, open only the matching entries, and list their IDs as sources. Answer only from those entries; if none fits, say so in the run notes instead of improvising.
 
 ## Length: fit the need
 
 - Answer only what was asked, in the investor's order.
+- **Follow-up replies are short:** usually 100 to 200 words. Answer what was asked; don't re-explain the plan.
 - If 100 words answers it, write 100. Plan explanations are usually 250 to 400 words. Go longer only when past replies to the same kind of question did (see the bank entry's evidence and the voice entries).
 - Hand-offs and status updates are a few lines (VO-12).
 - Next steps: point to the right place in the app, using the App brief. List individual SIPs or switches only if the investor asked how to execute.

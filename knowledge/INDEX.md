@@ -39,6 +39,7 @@ Only content in `knowledge/` may be used in customer replies. Anything in `learn
 | --- | --- |
 | Where Customer 360 lives and how to look up an investor | `knowledge/data/customer360-data.md` |
 | How to read and check the plan JSON | `knowledge/data/json-review.md` |
+| What every plan field means, plan status, actions, progress, lump sum plans, and where each shows in the app (Advisory reads this first) | `knowledge/data/plan-json-fields.md` |
 
 ## App screens (App agent)
 

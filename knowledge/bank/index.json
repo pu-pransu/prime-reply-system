@@ -1824,8 +1824,8 @@
     "exit load",
     "capital preservation"
    ],
-   "status": "time-sensitive",
-   "verify": "Fund ranks and availability in the app; exit loads and redemption timelines.",
+   "status": "current",
+   "verify": "Fund ranks in the app; exit loads.",
    "evidence": "9 email replies, latest 2026-12; Amee KB18 (extended)",
    "changed": true,
    "topic": "debt-emergency",
@@ -1851,7 +1851,7 @@
     "parking"
    ],
    "status": "time-sensitive",
-   "verify": "Current top-ranked funds in the app. Open decision D06 (any approved emergency-fund selection rule or list) is still pending.",
+   "verify": "Current top-ranked funds in the app. Selection rule decided 3 Dec 2026: any top-3 ranked arbitrage fund (closes D06).",
    "evidence": "6 email replies, latest 2026-11; Amee KB18, D06 (extended)",
    "changed": true,
    "topic": "debt-emergency",
