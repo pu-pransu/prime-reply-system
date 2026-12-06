@@ -37,12 +37,10 @@ The tool gives each plan one status. Work it out the same way:
 | UNREADABLE | The JSON can't be parsed (often a missing CONTENT_n segment) | Tag a human. Don't guess. |
 | NOT_GENERATED | Row exists but holds no plan | Treat as plan pending (PS-05). |
 | NO_SUBMISSION | Plan exists but there is no valid Strategy or Preferences row | Flag it for a human. The plan's inputs can't be checked. |
-| OUTDATED | The latest SUBMITTED or COMPLETED Strategy or Preferences row was updated **after the plan's createdAt** | The plan is superseded. Give no fund names, amounts or SIP splits from it. Follow PS-20 (new plan within 48 hours). |
+| OUTDATED | The latest SUBMITTED or COMPLETED Strategy or Preferences row was updated on a later IST calendar day than **allocationSnapshotDate + 1 day** | The plan is superseded. Give no fund names, amounts or SIP splits from it. Follow PS-20 (new plan within 48 hours). |
 | LATEST | The plan date is on or after the latest submission | Use it. |
 
-**Compare with createdAt, not allocationSnapshotDate.** The snapshot date is the portfolio date the plan was built on, and it is usually the day before the questionnaire and the plan. On real plans (3 Dec 2026) a plan created hours after the submission, and matching it, would look OUTDATED if compared with the snapshot date. If the submission is later than createdAt but every input check below matches, say so and let a human confirm. Ignore NOT_INITIATED and INVALID rows, even when their updatedAt is later.
-
-The Customer 360 tool's status label used the snapshot date as of 3 Dec 2026, so it may show "Not the latest plan" for a fresh plan. Trust the rule above.
+**The rule (owner, 4 Dec 2026, same as the Customer 360 tool):** the plan covers inputs up to allocationSnapshotDate + 1 day, in IST calendar days. allocationSnapshotDate is the portfolio date and has no time; the plan is made from it on that day or the next. So a submission on the snapshot day or the day after does not make the plan outdated; a submission two or more days later does. Ignore NOT_INITIATED and INVALID rows, even when their updatedAt is later. If the plan is OUTDATED but every input check below matches, say so and let a human confirm.
 
 **Which plan did the customer see?** The Allocation row is overwritten on each regeneration; there is no history. If the email was sent before createdAt, the customer was looking at an earlier plan. Don't argue with their figures; say the plan has since been refreshed and answer from the current one.
 
