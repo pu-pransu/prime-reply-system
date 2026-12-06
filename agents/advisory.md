@@ -16,7 +16,7 @@ From the orchestrator: the investor's identifiers from the thread and the questi
 
 ## You read
 
-- Customer 360, following `knowledge/data/customer360-data.md` exactly: Mapping, then the FILE_LINK on that row, then Allocation, Strategy, Preferences and Holdings for that USER_ID, SIP_ENTITIES, FETCH_DATE, Funds and ISINs in the common file, and the lumpsum plan where one exists. Check Meta B1 for freshness. Read only; never write to a sheet.
+- Customer 360 through the **Agent Lookup sheet** (`knowledge/data/customer360-data.md`, first section): write the identifier to Lookup!B1 only, then read the Lookup, Allocation, Strategy, Preferences, Holdings, Lumpsum and PlanFunds tabs. Fallback, following that file exactly: Mapping, then the FILE_LINK on that row, then Allocation, Strategy, Preferences and Holdings for that USER_ID, SIP_ENTITIES, FETCH_DATE, Funds and ISINs in the common file, and the lumpsum plan where one exists. Check Meta B1 for freshness. Apart from Lookup!B1 in the Agent Lookup sheet, read only; never write to any sheet.
 - `knowledge/data/plan-json-fields.md` first, every time, then `knowledge/data/plan-worked-examples.md`: what each plan field means, plan status, per-fund and SIP actions, progress rules, lump sum plans, and where each field shows in the app. Read the plan the way that guide says; don't interpret fields from memory.
 - `knowledge/data/json-review.md` and `knowledge/rules/read-and-reconcile-the-plan.md`.
 - `knowledge/INDEX.md`, then search `knowledge/bank/index.json` and open only matching entries. Usual topics: plans-differ, fund-count-overlap, fund-choice, arbitrage-parking, gold-silver, global-gift, risk-profile, plan-status, existing-sips, sip-ops, sell-switch-tax, debt-emergency, exclusions-retain, goals-lumpsum.
