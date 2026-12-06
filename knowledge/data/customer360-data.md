@@ -20,9 +20,11 @@ Common file: https://docs.google.com/spreadsheets/d/1h1RnNdoFDI2CR8dvM1SscUh1Xb0
 
 ## Looking up an investor
 
+0. **Which identifier to try first** (Pransu, 3 Dec 2026): a phone number in the email subject, then a phone number anywhere in the email, then the sender's email address. Customers often write from an address that is not on their account.
 1. In **Mapping**, search the investor's own identifier: User ID (starts with `U`), PU User ID, phone (last 10 digits, no country code) or email (lowercase). Several matches for one phone or email means several accounts: resolve against the sender and thread; never merge them.
 2. Open the link in that row's **FILE_LINK**. Always take it fresh from Mapping. Do not reuse a link from an earlier case or infer the file from the ID.
 3. In that file, use only rows whose USER_ID equals the investor's User ID. Each file holds many investors.
+4. **Read the ID and the data in the same read.** Row order can change between syncs, so a row number found earlier may hold another customer later. Holdings, Funds and ISIN's have thousands of unsorted rows and cannot be scanned by an agent. The orchestrator (code) should collect the customer's rows and the fund names for their ISINs and pass them to Advisory as one packet.
 
 ## Tabs in the investor's file
 

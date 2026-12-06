@@ -37,10 +37,14 @@ The tool gives each plan one status. Work it out the same way:
 | UNREADABLE | The JSON can't be parsed (often a missing CONTENT_n segment) | Tag a human. Don't guess. |
 | NOT_GENERATED | Row exists but holds no plan | Treat as plan pending (PS-05). |
 | NO_SUBMISSION | Plan exists but there is no valid Strategy or Preferences row | Flag it for a human. The plan's inputs can't be checked. |
-| OUTDATED | The latest Strategy or Preferences submission is on a later **calendar day (IST)** than the plan date | The plan is superseded. Give no fund names, amounts or SIP splits from it. Follow PS-20 (new plan within 48 hours). |
+| OUTDATED | The latest SUBMITTED or COMPLETED Strategy or Preferences row was updated **after the plan's createdAt** | The plan is superseded. Give no fund names, amounts or SIP splits from it. Follow PS-20 (new plan within 48 hours). |
 | LATEST | The plan date is on or after the latest submission | Use it. |
 
-The plan date is allocationSnapshotDate, or createdAt if that is missing. Compare calendar days only, because the snapshot date carries no time.
+**Compare with createdAt, not allocationSnapshotDate.** The snapshot date is the portfolio date the plan was built on, and it is usually the day before the questionnaire and the plan. On real plans (3 Dec 2026) a plan created hours after the submission, and matching it, would look OUTDATED if compared with the snapshot date. If the submission is later than createdAt but every input check below matches, say so and let a human confirm. Ignore NOT_INITIATED and INVALID rows, even when their updatedAt is later.
+
+The Customer 360 tool's status label used the snapshot date as of 3 Dec 2026, so it may show "Not the latest plan" for a fresh plan. Trust the rule above.
+
+**Which plan did the customer see?** The Allocation row is overwritten on each regeneration; there is no history. If the email was sent before createdAt, the customer was looking at an earlier plan. Don't argue with their figures; say the plan has since been refreshed and answer from the current one.
 
 **Input checks.** Before advising, compare the plan against the latest valid submissions:
 - idealRiskProfile against Strategy riskProfile.
@@ -58,7 +62,9 @@ A mismatch means the customer will see a different plan from the one you are rea
 | idealRiskProfile | Strategy, for example BALANCED | Strategy badge, "[Strategy] fits you" |
 | corePortfolioValue | Money the plan works on (₹). Goal-based and emergency money are outside it. | Strategy card "Core Portfolio" |
 | idealSipAmount | Monthly SIP budget (₹), or null | "SIPs of ₹X/mo" / "Recommendation for SIP of ₹X/mo" |
-| planDurationInMonth | Time over which the switches run | SWP durations |
+| planDurationInMonth | Overall plan window. It can be longer than the SWP legs (for example 6 vs 3). Use each leg's swpDurationInMonths for steps. | not shown |
+| allocationPlanCount, _id, userId | Plan count and IDs. Not for replies. | not shown |
+| emergency (top level) | Often null. Use recommendation.emergency. | not shown |
 
 ## 4. allocationStrategy: the target mix
 
@@ -67,7 +73,9 @@ A mismatch means the customer will see a different plan from the one you are rea
 - **groupWiseAllocations**: one row per risk group (High Risk, Medium Risk, Low Risk, Gold & Silver), with idealAllocationPercentage. In the app: the Strategy card, as current → ideal per group.
 - **categoryWiseAllocations**: one row per category, with snapshotAllocationPercentage (current), idealAllocationPercentage (target) and fund counts (idealAllocationFundCount absolute, minimum and maximum, against snapshotAllocationFundCount). In the app: the category list on the Allocation plan page ("Increase/Decrease by N%") and "Diversify from N to M funds".
 - **fundWiseAllocations**: one row per fund, with isin, category, group, segment, snapshotAllocationPercentage, and idealAllocationPercentage as absolute with lowerLimit and upperLimit.
-  - Only funds with **segment = CORE** are in the plan. Any other segment (goal-based, emergency) is "Outside plan": the app lists them under "The investments below will remain unchanged based on your preferences".
+  - Only funds with **segment = CORE** are in the plan. Other segments (SATELLITE, STRATEGIC, EMERGENCY, GOAL_BASED) are "Outside plan": the app lists them under "The investments below will remain unchanged based on your preferences". Their snapshot % can be a share of core plus outside money, so weights may add past 100%.
+  - Group codes: HIGH_RISK, MEDIUM_RISK, LOW_RISK, SILVER_AND_GOLD (the app's "Gold & Silver"), GLOBAL_US, HYBRID, DEBT_AND_ARBITRAGE, CHILDREN, RETIREMENT, OTHER, SECTORAL, INDEX, EMERGENCY.
+  - Fund-level idealAllocationFundCount is null. SIP plan rows have no snapshot fields; current SIPs come from Holdings.
   - In the SIP plan, absolute × idealSipAmount = the monthly SIP for that fund, rounded to a multiple of ₹100. These should add up to 100%. If they don't, flag it.
 
 `allocationStrategy.recommendation` holds the Preferences answers the plan used: emergency, globalPreference, goldAndSilverPreference and globalAboveThreshold.
@@ -76,24 +84,28 @@ A mismatch means the customer will see a different plan from the one you are rea
 
 ## 5. lumpsumRecommendations: the switches
 
-One entry per **held fund that the plan touches** (the sell side):
+One entry per **sell fund and buy leg**: a fund that moves into three buy funds appears three times, each entry with one targetAllocationFund. **Group the entries by isin and add up the legs** before talking about a fund. Each entry is for a held fund the plan touches (the sell side):
 
 | Field | Meaning |
 |---|---|
 | isin | Fund to sell or flag |
-| sellReasons, sellTags | Why (codes below) |
+| sellReasons, sellTags | Why (codes below). They can differ (sellReasons empty, sellTags filled). Use both together, as the tool does. |
 | stcg | true means part is kept for now to avoid short-term capital gains tax. The app shows it as **Sell later**. |
 | lockin | true means part is locked in (ELSS) and can't be sold yet |
 | highExposureTargetPercentage | Cap per fund, for concentration and high-exposure reasons |
 | missedGains | ₹ missed against better funds (MISSED_GAINS) |
 | recommendationStatus / DisplayText | What the app shows for this fund |
-| targetAllocationFund[] | Where the money goes (buy legs). **null means watch only**: flagged, no switch now. |
+| targetAllocationFund[] | Where the money goes (buy legs). **null or an empty list means no switch now**: watch only, or (with stcg or lockin true) held as Sell later. |
+| currentWealthAtAllocation | Value of the sell fund at the plan date (₹) |
+| insignificantAllocationPercentage | The fund's own share of core at the plan date, not a threshold |
+| invalidationType, underReviewAfterCompletion, recommendationStatusReason(Header) | Status details for the app. If set, mention only what the app shows. |
 
-Each buy leg has: isin, partialTransferAmount (₹ to move) and partialTransferPercentage, **transferType** (LUMPSUM or SWP), swpAmount and swpDurationInMonths, buyReasons, buyTags, importantNotes[].text (the app's "Important Note"), xirrDiff and xirrDiffDurationInMonths.
+Each buy leg has: isin, partialTransferAmount (₹ to move) and partialTransferPercentage (share of the **sell** fund), **transferType** (LUMPSUM or SWP), swpAmount and swpDurationInMonths, buyReasons, buyTags, importantNotes[].text (the app's "Important Note"), xirrDiff and xirrDiffDurationInMonths.
 
 **How each switch is done** (this is what the app's "Steps to Reallocate" shows):
 - LUMPSUM: redeem ₹X from the sell fund, wait for the bank credit (usually 3 to 4 working days), then invest the same amount in the buy fund as a lump sum.
-- SWP: set up an SWP of ₹swpAmount a month for swpDurationInMonths months from the sell fund, and invest each instalment in the buy fund.
+- SWP: set up an SWP of ₹swpAmount a month for swpDurationInMonths months from the sell fund, and invest each instalment in the buy fund. swpAmount is rounded up, so swpAmount × months can be a few rupees over partialTransferAmount. That is expected.
+- If the platform won't allow an SWP, the fallback is to redeem the same amount manually each month (ST-04).
 
 **Sell reason codes** (the app's wording is on the right):
 
@@ -108,8 +120,13 @@ Each buy leg has: isin, partialTransferAmount (₹ to move) and partialTransferP
 | REALLOCATED_PREFERENCE | Reallocated as per your preferences (for example gold or global set to No, or a category to exit) |
 | MISSED_GAINS | ₹X missed gains versus better funds |
 | POOR_PERFORMANCE | Poor performance |
+| FULLY_OPTIMISED_FOR_STCG_EXIT-LOAD | The sale is sized to avoid short-term tax and exit load. Inferred from real plans: confirm with the advisory team before explaining it in detail. |
+| NOT_FULLY_OPTIMISED_FOR_STCG_EXIT-LOAD | Some short-term tax or exit load applies. Point to the app's Taxation figures. Inferred; confirm. |
+| PARTIAL_SELL_TAX | Partly sold now, the rest later, for tax. Inferred; confirm. |
 
-**Buy reason codes:** TOP_RANKED_FUND (top ranked in its category), INCREASES_EXPOSURE / ADDS_EXPOSURE (in [category]), IMPROVES_DIVERSIFICATION, CONSOLIDATES_FUNDS.
+highExposureTargetPercentage is the per-fund cap. It is 0 on a full exit, and it can equal the current share on a fund held as Sell later.
+
+**Buy reason codes** (in buyReasons and buyTags; they can differ on the same leg, so use both): TOP_RANKED_FUND (top ranked in its category), INCREASES_EXPOSURE / ADDS_EXPOSURE (in [category]), IMPROVES_DIVERSIFICATION, CONSOLIDATES_FUNDS.
 
 A buy fund is not always rank 1. The app's Important Note explains why (for example an index fund at small portfolio sizes, or a fund the customer already holds). Explain with the reason codes and the note. Don't invent a reason.
 
@@ -152,7 +169,11 @@ See GS-03, AP-12 and ES-07. A Stop or Decrease on a restricted gold fund may not
 - SIP_ENTITIES: detectedAmount ₹/month. EXTERNAL means the SIP runs outside PowerUp.
 - UPDATED_AT.
 
-Holdings come from MF Central (Mapping FETCH_DATE), so a SIP or redemption done after that date isn't there yet.
+Holdings come from MF Central (Mapping FETCH_DATE), so a SIP or redemption done after that date isn't there yet. UPDATED_AT is an IST text date, not epoch. Blank SIP fields mean no SIP was detected, which isn't proof there is none: ask the customer to check Active SIPs.
+
+If a running SIP's ISIN is close to but not the same as a planned fund's ISIN (same fund, different plan or option), don't treat them as the same fund. Flag it for a human.
+
+A category the customer chose to exit can still have a target and be held, when the sale is deferred for tax (stcg) or lock-in. Explain that it will be sold later, as Sell later shows.
 
 ## 7. Has the customer done it? (progress)
 
