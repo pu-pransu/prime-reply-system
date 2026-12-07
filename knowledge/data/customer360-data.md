@@ -27,9 +27,9 @@ Sheet: **Customer 360 Agent Lookup**, https://docs.google.com/spreadsheets/d/1K4
 3. Read the tabs for that customer: **Allocation** (A1:K3; C1 must say OK and B3 must equal B4; join CONTENT to CONTENT_8), **Strategy**, **Preferences**, **Holdings** (fund names included), **Lumpsum**, and **PlanFunds** (names, categories, AMC and SIP availability for every ISIN in the plan).
 4. When done, clear Lookup!B1. One lookup at a time: if B1 already holds a value you didn't write, wait a minute and read it again before overwriting.
 
-If the sheet is unavailable, use the manual steps below.
+If the sheet is unavailable or B2 is not `OK`, stop: it is a red flag. Tag a person with what's missing. Don't scan the Customer 360 files yourself.
 
-## Looking up an investor manually
+## Reference: how the data is laid out (used by the lookup sheet; for people, not for agent lookups)
 
 0. **Which identifier to try first** (Pransu, 3 Dec 2026): a phone number in the email subject, then a phone number anywhere in the email, then the sender's email address. Customers often write from an address that is not on their account.
 1. In **Mapping**, search the investor's own identifier: User ID (starts with `U`), PU User ID, phone (last 10 digits, no country code) or email (lowercase). Several matches for one phone or email means several accounts: resolve against the sender and thread; never merge them.

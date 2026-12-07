@@ -45,7 +45,7 @@ Tag a person and say exactly what information is missing. When they add it and t
 
 ## 5. Finish
 
-- Save the reply as a **Gmail draft** with the Gmail connector, signed in as **Prateek's mailbox only** (Pransu, 6 Dec 2026), as a reply in the original thread, after checking for newer messages and existing human drafts. Never overwrite a human's edits. Follow `knowledge/rules/mail-safety.md`.
+- Save the reply as a **Gmail draft** with the Gmail connector, signed in as **Prateek's mailbox only** (Pransu, 6 Dec 2026), as a reply in the original thread, then **mark the customer's email unread again** (so it stays visible in Prateek's inbox), after checking for newer messages and existing human drafts. Never overwrite a human's edits. Follow `knowledge/rules/mail-safety.md`.
 - **Tag the person who triggered the draft** for review. If they cannot review it, they tag a senior person themselves.
 - Show the draft's sources (bank entry IDs) and the run log.
 - **Never send.** A person finalises and sends every reply.
