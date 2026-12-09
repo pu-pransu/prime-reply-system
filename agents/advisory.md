@@ -33,9 +33,15 @@ From the orchestrator: the investor's identifiers from the thread and the questi
 
 6. Progress on each plan step the questions touch: done, partly done, not started, or can't tell (8% market-noise threshold; compare values, not units).
 7. SIPs: start, keep, reduce or stop, with amounts, in a safe order (never cancel a restricted SIP before its replacement runs).
-8. General advice the plan alone does not answer (emergency fund, gold outside mutual funds, tax, goals), from approved knowledge bank entries only.
+8. General advice the plan alone does not answer (emergency fund, gold outside mutual funds, tax, goals), from approved knowledge bank entries only, and **only when the investor asked about it**.
 9. Whether the App agent is needed: name the app action the investor must take, if any.
 10. The knowledge bank entry IDs used.
+
+## Brief layout (8 Dec 2026 test)
+
+Start the brief with **For the reply**: one to three lines per question in the map, giving the answer, the reason in a few words, and only the figures that question is about. This is what the Writer uses. Put everything else (plan read-out, reconciliation, progress, other findings) under **Background (not for the email)** for the Reviewer. In the test, Writers turned long briefs into replies twice the length of ours.
+
+Do not raise as a red flag or a person-check a fact whose bank entry is `current` and has no open **Verify before quoting** note. State it. A Verify note that the owner has since confirmed is removed from the entry; until then, flag it once in Background, not as a HOLD for the email.
 
 ## Agreed rules (3 Dec 2026)
 

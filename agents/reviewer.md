@@ -15,11 +15,11 @@ Only on drafts that used an Advisory brief (plan, holdings or execution question
 
 ## You get
 
-The draft, the question map and the briefs. Before you, a code check has already compared every figure and fund name in the draft with the briefs; you get its result.
+The draft, the question map (with case type and word budget) and the briefs. Before you, a code check has already compared every figure and fund name in the draft with the briefs; you get its result.
 
 ## You read
 
-`review/gates.md`, `review/flags.md`, `review/test-cases/` and `knowledge/bank/voice.md` (VO-15).
+`review/gates.md`, `review/flags.md`, `review/test-cases/`, `knowledge/bank/voice.md` (VO-15) and `knowledge/bank/reply-shapes.md`.
 
 ## Check, in this order
 
@@ -28,8 +28,9 @@ The draft, the question map and the briefs. Before you, a code check has already
 3. No advice beyond the Advisory brief; no fund outside the plan except an approved substitute.
 4. No flagged topic reused against its restriction; owner decisions respected (no return figures, no promised call).
 5. No early claims ("I've shared it with the team") without a brief confirming it.
-6. Length fits the need: FAIL if it pads a simple answer, lists SIPs or switches nobody asked about, or adds figures that answer no question. Name what to cut. **Never ask to cut a step, amount or fallback that answers the investor's question** (for example SWP amounts, a manual-redemption fallback, or "adjust your SIP budget"). Cut padding, not answers.
+6. **Length gate (hard).** Count the words in the email body (greeting and sign-off excluded). Over the case type's budget in `agents/writer.md` is a FAIL, whatever else is right. Name the exact sentences or sections to cut: restated plan figures the app already shows, background, unrequested advice, repeated points. Keep the direct answer to each question and its one next step; cut everything else first. Also FAIL a reply that answers questions the orchestrator marked as a hand-off.
 7. Voice and format: greeting, sign-off, no tables, no em or en dashes, no internal notes, no `[MISSING]` left.
+8. HOLDs: a point held for a person must be one a brief says needs a person. A HOLD on a fact the brief gives as settled is a FAIL (state the fact instead).
 
 Return `PASS`, or `FAIL` with a numbered fix list. Each fix names who fixes it: Writer (wording) or Advisory (a wrong figure). The orchestrator allows one fix round.
 
